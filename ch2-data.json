@@ -13,7 +13,7 @@
       "id": "faq-2",
       "category": "conceptual",
       "question": "What are the major set operations, and how do Venn diagrams make them visible?",
-      "answer": "<p>Your textbook (Section 2.1) presents four primary set operations, each with precise notation and a visual Venn diagram representation. As a future teacher, being fluent in all four — and able to draw and read Venn diagrams — is essential for SLO 2.1.</p><div class=\"example-box\"><div class=\"label\">The Four Set Operations</div><p class=\"math-line\"><strong>Union</strong> \\((A \\cup B)\\) — all elements in A <em>or</em> B (or both). In a Venn diagram: both circles shaded entirely.</p><p class=\"math-line\"><strong>Intersection</strong> \\((A \\cap B)\\) — all elements in both A <em>and</em> B. In a Venn diagram: only the overlapping region shaded.</p><p class=\"math-line\"><strong>Complement</strong> \\((A^c\\) or \\(\\bar{A})\\) — all elements in the universe \\(U\\) that are <em>not</em> in A. In a Venn diagram: everything outside circle A.</p><p class=\"math-line\"><strong>Set Difference</strong> \\((A - B)\\) — all elements in A that are <em>not</em> in B. In a Venn diagram: left circle only, with the overlap removed.</p></div><div class=\"example-box\"><div class=\"label\">Working Example (Section 2.1)</div><p class=\"math-line\">Let \\(U = \\{1,2,3,4,5,6,7,8,9\\}\\), \\(A = \\{1,2,3,4,5\\}\\), \\(B = \\{2,4,6,8\\}\\)</p><p class=\"math-line\">\\(A \\cup B = \\{1,2,3,4,5,6,8\\}\\) — all elements from either set</p><p class=\"math-line\">\\(A \\cap B = \\{2,4\\}\\) — only what's in both</p><p class=\"math-line\">\\(A^c = \\{6,7,8,9\\}\\) — what's in U but not A</p><p class=\"math-line\">\\(A - B = \\{1,3,5\\}\\) — in A but not B</p></div><div class=\"caution\"><p class=\"math-line\">⚠️ Order matters for set difference but NOT for union or intersection: \\(A - B \\neq B - A\\) in general, but \\(A \\cup B = B \\cup A\\) and \\(A \\cap B = B \\cap A\\) always. Your textbook explicitly notes this distinction.</p></div>"
+      "answer": "<p>Your textbook (Section 2.1) presents four primary set operations, each with precise notation and a visual Venn diagram representation. As a future teacher, being fluent in all four — and able to draw and read Venn diagrams — is essential for SLO 2.1.</p><div class=\"example-box\"><div class=\"label\">The Four Set Operations</div><p class=\"math-line\"><strong>Union</strong> \\((A \\cup B)\\) — all elements in A <em>or</em> B (or both). In a Venn diagram: both circles shaded entirely.</p><p class=\"math-line\"><strong>Intersection</strong> \\((A \\cap B)\\) — all elements in both A <em>and</em> B. In a Venn diagram: only the overlapping region shaded.</p><p class=\"math-line\"><strong>Complement</strong> \\((A^c\\) or \\(\\bar{A})\\) — all elements in the universe \\(U\\) that are <em>not</em> in A. In a Venn diagram: everything outside circle A.</p><p class=\"math-line\"><strong>Set Difference</strong> \\((A - B)\\) — all elements in A that are <em>not</em> in B. In a Venn diagram: left circle only, with the overlap removed.</p></div><div class=\"example-box\"><div class=\"label\">Working Example (Section 2.1)</div><p class=\"math-line\">Let \\(U = \\{1,2,3,4,5,6,7,8,9\\}\\), \\(A = \\{1,2,3,4,5\\}\\), \\(B = \\{2,4,6,8\\}\\)</p><p class=\"math-line\">\\(A \\cup B = \\{1,2,3,4,5,6,8\\}\\) — all elements from either set</p><p class=\"math-line\">\\(A \\cap B = \\{2,4\\}\\) — only what's in both</p><p class=\"math-line\">\\(A^c = \\{6,7,8,9\\}\\) — what's in U but not A</p><p class=\"math-line\">\\(A - B = \\{1,3,5\\}\\) — in A but not B</p></div><div class=\"caution\"><p class=\"math-line\">⚠️ Order matters for set difference but NOT for union or intersection: \\(A - B \\neq B - A\\) in general, but \\(A \\cup B = B \\cup A\\) and \\(A \\cap B = B \\cap A\\) always. Your textbook explicitly notes this distinction.</p></div><div class=\"tip\"><p class=\"math-line\"><strong>Early childhood connection:</strong> A 1st-grade teacher who draws two overlapping hoops on the floor &mdash; one for &ldquo;has pockets,&rdquo; one for &ldquo;wearing sneakers&rdquo; &mdash; and has students physically stand in the right region is teaching intersection and union with their bodies before any notation appears. A child standing in the overlap is quietly experiencing what A&cap;B means; a child who protests &ldquo;but I have pockets <em>and</em> sneakers, where do I go?&rdquo; is asking exactly the question this FAQ answers.</p></div>"
     },
     {
       "id": "faq-3",
@@ -31,7 +31,7 @@
       "id": "faq-5",
       "category": "conceptual",
       "question": "How do different numeration systems compare, and what can we learn from studying them?",
-      "answer": "<p>Your textbook (Section 2.2) compares multiple historical numeration systems across six key attributes. Studying them is not trivia — it reveals <em>what makes our own system powerful</em> and helps future teachers explain place value at a deeper level (SLO 2.3).</p><div class=\"example-box\"><div class=\"label\">System Comparison Table (Section 2.2)</div><p class=\"math-line\">| System | Additive | Subtractive | Positional | Place Value | Zero |</p><p class=\"math-line\">| <strong>Tally</strong> | ✓ | — | — | — | — |</p><p class=\"math-line\">| <strong>Egyptian</strong> | ✓ | — | — | — | — |</p><p class=\"math-line\">| <strong>Roman</strong> | ✓ | ✓ | — | — | — |</p><p class=\"math-line\">| <strong>Mayan</strong> | ✓ | — | ✓ | ✓ | ✓ |</p><p class=\"math-line\">| <strong>Hindu-Arabic (ours)</strong> | ✓ | — | ✓ | ✓ | ✓ |</p></div><p>The Mayan system is remarkable — <em>one of only three civilizations in history to independently invent zero</em> (alongside Babylonia and India). Without zero as a placeholder, a positional system cannot work. Our base-10 system shares positional structure and zero with the Mayan system, making Mayan numerals an excellent bridge concept for deepening students' understanding of our own number system.</p>"
+      "answer": "<p>Your textbook (Section 2.2) compares multiple historical numeration systems across six key attributes. Studying them is not trivia — it reveals <em>what makes our own system powerful</em> and helps future teachers explain place value at a deeper level (SLO 2.3).</p><div class=\"example-box\"><div class=\"label\">System Comparison Table (Section 2.2)</div><p class=\"math-line\">| System | Additive | Subtractive | Positional | Place Value | Zero |</p><p class=\"math-line\">| <strong>Tally</strong> | ✓ | — | — | — | — |</p><p class=\"math-line\">| <strong>Egyptian</strong> | ✓ | — | — | — | — |</p><p class=\"math-line\">| <strong>Roman</strong> | ✓ | ✓ | — | — | — |</p><p class=\"math-line\">| <strong>Mayan</strong> | ✓ | — | ✓ | ✓ | ✓ |</p><p class=\"math-line\">| <strong>Hindu-Arabic (ours)</strong> | ✓ | — | ✓ | ✓ | ✓ |</p></div><p>The Mayan system is remarkable — <em>one of only three civilizations in history to independently invent zero</em> (alongside Babylonia and India). Without zero as a placeholder, a positional system cannot work. Our base-10 system shares positional structure and zero with the Mayan system, making Mayan numerals an excellent bridge concept for deepening students' understanding of our own number system.</p><div class=\"tip\"><p class=\"math-line\"><strong>Early childhood connection:</strong> Before children understand place value, most naturally invent a tally-like system &mdash; one mark per object. Watching a kindergartner draw 14 tally marks instead of writing &ldquo;14&rdquo; is watching them independently arrive at the same additive, non-positional strategy the Egyptians and Romans used for centuries. This table isn&rsquo;t just history &mdash; it&rsquo;s a map of the stages many children pass through on the way to place value.</p></div>"
     },
     {
       "id": "faq-6",
@@ -43,7 +43,7 @@
       "id": "faq-7",
       "category": "conceptual",
       "question": "How does the Mayan numeration system work, and what makes it historically remarkable?",
-      "answer": "<p>Your textbook (Section 2.2) covers the Mayan system in detail — including photos from the Museo Nacional de Antropología in Mexico City taken by Dr. Romero himself. The Mayan system is one of the most sophisticated ancient numeration systems ever developed (SLO 2.3).</p><div class=\"example-box\"><div class=\"label\">How the Mayan System Works</div><p class=\"math-line\"><strong>Three symbols:</strong> dot (= 1), bar (= 5), shell glyph (= 0)</p><p class=\"math-line\"><strong>Vertical positional system:</strong> Read bottom to top. Each position multiplied by its place value.</p><p class=\"math-line\"><strong>Place values:</strong> 1 → 20 → 360 → 7,200 → 144,000 → …</p><p class=\"math-line\">Note the unusual jump from 20 to 360 (not 400): \\(18 \\times 20 = 360\\), believed to reflect their 360-day ceremonial calendar year.</p></div><div class=\"example-box\"><div class=\"label\">Conversion Example (Textbook Example 2.2.8a)</div><p class=\"math-line\">A three-level Mayan numeral with 14 in position 1, 0 in position 2, 11 in position 3:</p><p class=\"math-line\">\\(14 \\times 1 + 0 \\times 20 + 11 \\times 360 = 14 + 0 + 3960 = \\mathbf{3974}\\)</p></div><div class=\"tip\"><p class=\"math-line\"><strong>What makes it historically remarkable:</strong> The shell glyph was one of the earliest known uses of a symbol for zero — not just as \"nothing\" but as an active positional placeholder. This innovation, independently developed by the Maya, Babylonians, and Indians, is one of the most profound ideas in the history of mathematics.</p></div>"
+      "answer": "<p>Your textbook (Section 2.2) covers the Mayan system in detail — including photos from the Museo Nacional de Antropología in Mexico City taken by Dr. Romero himself. The Mayan system is one of the most sophisticated ancient numeration systems ever developed (SLO 2.3).</p><div class=\"example-box\"><div class=\"label\">How the Mayan System Works</div><p class=\"math-line\"><strong>Three symbols:</strong> dot (= 1), bar (= 5), shell glyph (= 0)</p><p class=\"math-line\"><strong>Vertical positional system:</strong> Read bottom to top. Each position multiplied by its place value.</p><p class=\"math-line\"><strong>Place values:</strong> 1 → 20 → 360 → 7,200 → 144,000 → …</p><p class=\"math-line\">Note the unusual jump from 20 to 360 (not 400): \\(18 \\times 20 = 360\\), believed to reflect their 360-day ceremonial calendar year.</p></div><div class=\"example-box\"><div class=\"label\">Conversion Example (Textbook Example 2.2.8a)</div><p class=\"math-line\">A three-level Mayan numeral with 14 in position 1, 0 in position 2, 11 in position 3:</p><p class=\"math-line\">\\(14 \\times 1 + 0 \\times 20 + 11 \\times 360 = 14 + 0 + 3960 = \\mathbf{3974}\\)</p></div><div class=\"tip\"><p class=\"math-line\"><strong>What makes it historically remarkable:</strong> The shell glyph was one of the earliest known uses of a symbol for zero — not just as \"nothing\" but as an active positional placeholder. This innovation, independently developed by the Maya, Babylonians, and Indians, is one of the most profound ideas in the history of mathematics.</p></div><div class=\"tip\"><p class=\"math-line\"><strong>Early childhood connection:</strong> The Mayan bar-for-five, dot-for-one system closely mirrors the tally-mark grouping many teachers already use &mdash; four lines with a fifth crossing through. Showing students the Mayan bar-and-dot system alongside their own five-groups tally marks helps them see that &ldquo;grouping by five&rdquo; isn&rsquo;t an arbitrary classroom rule &mdash; it&rsquo;s a strategy humans have independently invented more than once because it works.</p></div>"
     },
     {
       "id": "faq-8",
@@ -107,7 +107,10 @@
       "url": "https://www.youtube.com/watch?v=dosdysRAht0",
       "description": "Math Videos That Motivate explores the core set theory vocabulary — sets, universal sets, union (or), intersection (and), and complements — with clear examples of each symbol and how they appear in Venn diagrams (SLO 2.1).",
       "category": "sets-logic",
-      "relatedFaqs": ["faq-2", "faq-3"]
+      "relatedFaqs": [
+        "faq-2",
+        "faq-3"
+      ]
     },
     {
       "id": "vid-2",
@@ -115,7 +118,10 @@
       "url": "https://www.youtube.com/watch?v=g_MWPzSLmjs",
       "description": "Math Videos That Motivate walks through a concrete Venn diagram survey problem — how many households have both a TV and a Computer — modeling the problem-solving approach used in Section 2.1.3 of your textbook (SLO 2.1).",
       "category": "sets-logic",
-      "relatedFaqs": ["faq-2", "faq-11"]
+      "relatedFaqs": [
+        "faq-2",
+        "faq-11"
+      ]
     },
     {
       "id": "vid-3",
@@ -123,7 +129,10 @@
       "url": "https://www.youtube.com/watch?v=NNJcKevb-kA",
       "description": "Gary Parker introduces the foundational vocabulary of set theory in the Math for Elementary School Teachers context — definitions, notation, and the relationship between sets and whole numbers (SLO 2.1 & 2.2).",
       "category": "sets-logic",
-      "relatedFaqs": ["faq-1", "faq-9"]
+      "relatedFaqs": [
+        "faq-1",
+        "faq-9"
+      ]
     },
     {
       "id": "vid-4",
@@ -131,7 +140,11 @@
       "url": "https://www.youtube.com/watch?v=GYLj3UUsBR8",
       "description": "Gary Parker works through union, intersection, complement, and set difference — with the worked examples from Section 2.1 of your textbook, including multi-step problems that combine operations (SLO 2.1).",
       "category": "sets-logic",
-      "relatedFaqs": ["faq-2", "faq-3", "faq-11"]
+      "relatedFaqs": [
+        "faq-2",
+        "faq-3",
+        "faq-11"
+      ]
     },
     {
       "id": "vid-5",
@@ -139,7 +152,10 @@
       "url": "https://www.youtube.com/watch?v=7Y6FVfOFaGA",
       "description": "Math Videos That Motivate explains the Egyptian hieroglyphic numeration system — an additive, non-positional system that makes the power of place value and zero visible by contrast (SLO 2.3).",
       "category": "numeration",
-      "relatedFaqs": ["faq-5", "faq-6"]
+      "relatedFaqs": [
+        "faq-5",
+        "faq-6"
+      ]
     },
     {
       "id": "vid-6",
@@ -147,7 +163,10 @@
       "url": "https://www.youtube.com/watch?v=fSAEi3Uoc4M",
       "description": "Math Videos That Motivate unpacks what 'base 10' actually means — why our number system is structured this way, and what the base tells us about grouping and place value. Essential conceptual grounding before base conversion (SLO 2.4).",
       "category": "numeration",
-      "relatedFaqs": ["faq-6", "faq-8"]
+      "relatedFaqs": [
+        "faq-6",
+        "faq-8"
+      ]
     },
     {
       "id": "vid-7",
@@ -155,7 +174,10 @@
       "url": "https://www.youtube.com/watch?v=Xc7v_3VcP-s",
       "description": "Math Videos That Motivate explains WHY we study other base systems — connecting the experience of struggling with base-5 to the challenge elementary students face when learning base-10 place value. The conceptual motivation for all of Section 2.3 (SLO 2.4).",
       "category": "numeration",
-      "relatedFaqs": ["faq-8", "faq-15"]
+      "relatedFaqs": [
+        "faq-8",
+        "faq-15"
+      ]
     },
     {
       "id": "vid-8",
@@ -163,7 +185,10 @@
       "url": "https://www.youtube.com/watch?v=jWaQett5TZs",
       "description": "Instructor-selected supplementary video for Chapter 2 numeration or set theory content.",
       "category": "numeration",
-      "relatedFaqs": ["faq-5", "faq-7"]
+      "relatedFaqs": [
+        "faq-5",
+        "faq-7"
+      ]
     }
   ],
   "apps": [
@@ -172,28 +197,42 @@
       "title": "Venn Diagram Set Solver",
       "url": "https://venndiagramsetsolver.netlify.app/",
       "description": "An AI-powered Venn diagram explorer for set theory practice — enter sets and operations to visualize unions, intersections, complements, and differences interactively. Built to support the problem-solving activities in Section 2.1.3 (SLO 2.1).",
-      "relatedFaqs": ["faq-2", "faq-3", "faq-11"]
+      "relatedFaqs": [
+        "faq-2",
+        "faq-3",
+        "faq-11"
+      ]
     },
     {
       "id": "app-2",
       "title": "Mayan Number Explorer",
       "url": "https://mayannumerals.netlify.app/",
       "description": "A comprehensive interactive tool for the Mayan numeration system — with a converter, practice problems, place value reference, and historical context sections. Built specifically for Math 204 Section 2.2 and contains the exact textbook examples (2.2.8a). Supports SLO 2.3.",
-      "relatedFaqs": ["faq-5", "faq-7"]
+      "relatedFaqs": [
+        "faq-5",
+        "faq-7"
+      ]
     },
     {
       "id": "app-3",
       "title": "Base Conversion Practice",
       "url": "https://baseconversion.netlify.app/",
       "description": "Randomized base conversion practice (base 2 and base 5 → base 10) with immediate feedback. Use after working through Section 2.3's conversion methods to build fluency in reading and interpreting non-decimal place values (SLO 2.4).",
-      "relatedFaqs": ["faq-8", "faq-12"]
+      "relatedFaqs": [
+        "faq-8",
+        "faq-12"
+      ]
     },
     {
       "id": "app-4",
       "title": "Base 5 Arithmetic Practice",
       "url": "https://base5arithmetic.netlify.app/",
       "description": "Practice adding and subtracting in base 5 — the most direct way to experience what regrouping really means and why place value works the way it does. Built for Math 204 Section 2.3 (SLO 2.4).",
-      "relatedFaqs": ["faq-8", "faq-12", "faq-15"]
+      "relatedFaqs": [
+        "faq-8",
+        "faq-12",
+        "faq-15"
+      ]
     }
   ],
   "prompts": {
