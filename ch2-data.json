@@ -1,103 +1,184 @@
 {
-  "section": "2.1-2.4",
+  "section": "Chapter 2 · Sections 2.1–2.3",
   "title": "Sets, Counting & Numeration: Connecting Early Math to Advanced Ideas",
-  "learningObjective": "SLO 2.1: Demonstrate an understanding of foundational set theory by defining and manipulating sets and using set operations (union, intersection, complement) to construct and analyze new sets. SLO 2.2: Analyze and apply the properties and functions of whole numbers, distinguishing between cardinal, ordinal, and identification uses and explaining ordering through set-based representations. SLO 2.3: Compare Egyptian, Roman, Mayan, and Hindu-Arabic numeration systems, identifying differences in place value, positionality, and arithmetic operations. SLO 2.4: Demonstrate proficiency with the Hindu-Arabic numeration system by converting between bases, expanding numbers, and articulating the system's structure and base.",
+  "learningObjective": "SLO 2.1: Use sets, correspondence, and representations to explain counting, quantity, and whole-number relationships. Targets M2.01 (sets and Venn diagrams) and M2.02 (counting and number uses). SLO 2.2: Represent and interpret numbers across numeration systems, explaining grouping, place value, symbols, and zero. Targets M2.03 (historical numeration), M2.04 (base-ten place value), and M2.05 (bases two and five).",
   "faqs": [
     {
       "id": "faq-1",
       "category": "conceptual",
       "question": "What is a set, and why does understanding set theory matter for teaching elementary mathematics?",
-      "answer": "<p>Your textbook opens Chapter 2 with a clear answer: \"Set theory is not just theoretical — it has practical applications in daily life. More than a math topic, set theory is a way of thinking that helps us understand and navigate the world\" (Section 2.1, Feike, Schwingendorf & Gregg, 2018).</p><div class=\"example-box\"><div class=\"label\">Definition: Set (Section 2.1)</div><p class=\"math-line\">A <strong>set</strong> is a well-defined collection of objects, called <strong>elements</strong> or <strong>members</strong>. Sets can be described by listing their elements in braces: \\(A = \\{1, 2, 3, 4, 5\\}\\), or using set-builder notation: \\(A = \\{x \\mid x \\text{ is a counting number less than 6}\\}\\).</p><p class=\"math-line\">Sets can be <strong>finite</strong> (countable elements) or <strong>infinite</strong> (like the set of all whole numbers).</p></div><div class=\"tip\"><p class=\"math-line\"><strong>Why it matters for future teachers:</strong> When young children count, they naturally group objects into sets. Sorting by color, size, or shape is set thinking. The formal vocabulary of set theory gives teachers precise language to describe what children are already doing intuitively — and helps build the foundation for understanding numbers as the <em>sizes</em> of sets (cardinal numbers).</p></div><p>In the classroom, sets help students learn sorting, classifying, and comparing — concepts that appear across science, language arts, and daily activities. A strong foundation in set theory allows you to recognize these early mathematical experiences and support students in making deeper connections (Feike et al., 2018).</p>"
+      "answer": "<p>A <strong>set</strong> is a well-defined collection of objects, called elements or members. Set notation gives future teachers precise ways to describe membership, classification, and relationships among collections.</p><div class=\"example-box\"><div class=\"label\">A clear mathematical example</div><p class=\"math-line\">Let \\(A=\\{1,2,3,4,5\\}\\). Then \\(3\\in A\\), but \\(8\\notin A\\). The set \\(B=\\{5,4,3,2,1\\}\\) is equal to \\(A\\): listing order does not change a set.</p><p class=\"math-line\">A <strong>finite</strong> set has a finite number of elements. An <strong>infinite</strong> set does not; for example, the set of whole numbers is infinite.</p></div><div class=\"tip\"><div class=\"label\">Thinking like a future teacher</div><p class=\"math-line\">When children sort buttons by color, count a collection, or match one cup to each person, they are reasoning about collections and quantities. Formal set notation is a useful adult mathematical language for describing these actions; we need not assume children are consciously doing formal set theory.</p></div>",
+      "masteryTargets": [
+        "M2.01",
+        "M2.02"
+      ]
     },
     {
       "id": "faq-2",
       "category": "conceptual",
       "question": "What are the major set operations, and how do Venn diagrams make them visible?",
-      "answer": "<p>Your textbook (Section 2.1) presents four primary set operations, each with precise notation and a visual Venn diagram representation. As a future teacher, being fluent in all four — and able to draw and read Venn diagrams — is essential for SLO 2.1.</p><div class=\"example-box\"><div class=\"label\">The Four Set Operations</div><p class=\"math-line\"><strong>Union</strong> \\((A \\cup B)\\) — all elements in A <em>or</em> B (or both). In a Venn diagram: both circles shaded entirely.</p><p class=\"math-line\"><strong>Intersection</strong> \\((A \\cap B)\\) — all elements in both A <em>and</em> B. In a Venn diagram: only the overlapping region shaded.</p><p class=\"math-line\"><strong>Complement</strong> \\((A^c\\) or \\(\\bar{A})\\) — all elements in the universe \\(U\\) that are <em>not</em> in A. In a Venn diagram: everything outside circle A.</p><p class=\"math-line\"><strong>Set Difference</strong> \\((A - B)\\) — all elements in A that are <em>not</em> in B. In a Venn diagram: left circle only, with the overlap removed.</p></div><div class=\"example-box\"><div class=\"label\">Working Example (Section 2.1)</div><p class=\"math-line\">Let \\(U = \\{1,2,3,4,5,6,7,8,9\\}\\), \\(A = \\{1,2,3,4,5\\}\\), \\(B = \\{2,4,6,8\\}\\)</p><p class=\"math-line\">\\(A \\cup B = \\{1,2,3,4,5,6,8\\}\\) — all elements from either set</p><p class=\"math-line\">\\(A \\cap B = \\{2,4\\}\\) — only what's in both</p><p class=\"math-line\">\\(A^c = \\{6,7,8,9\\}\\) — what's in U but not A</p><p class=\"math-line\">\\(A - B = \\{1,3,5\\}\\) — in A but not B</p></div><div class=\"caution\"><p class=\"math-line\">⚠️ Order matters for set difference but NOT for union or intersection: \\(A - B \\neq B - A\\) in general, but \\(A \\cup B = B \\cup A\\) and \\(A \\cap B = B \\cap A\\) always. Your textbook explicitly notes this distinction.</p></div><div class=\"tip\"><p class=\"math-line\"><strong>Early childhood connection:</strong> A 1st-grade teacher who draws two overlapping hoops on the floor &mdash; one for &ldquo;has pockets,&rdquo; one for &ldquo;wearing sneakers&rdquo; &mdash; and has students physically stand in the right region is teaching intersection and union with their bodies before any notation appears. A child standing in the overlap is quietly experiencing what A&cap;B means; a child who protests &ldquo;but I have pockets <em>and</em> sneakers, where do I go?&rdquo; is asking exactly the question this FAQ answers.</p></div>"
+      "answer": "<p>Set operations describe how the membership of collections changes when we combine, compare, or exclude elements. A Venn diagram shows the regions, but the regions must be interpreted relative to a stated universe.</p><div class=\"example-box\"><div class=\"label\">Four operations</div><p class=\"math-line\"><strong>Union:</strong> \\(A\\cup B\\) contains elements in \\(A\\) <em>or</em> \\(B\\), including those in both.</p><p class=\"math-line\"><strong>Intersection:</strong> \\(A\\cap B\\) contains elements in both sets.</p><p class=\"math-line\"><strong>Complement:</strong> \\(A^c=U\\setminus A\\) contains elements in the universe \\(U\\) but not in \\(A\\).</p><p class=\"math-line\"><strong>Difference:</strong> \\(A\\setminus B\\) contains elements in \\(A\\) but not in \\(B\\).</p></div><div class=\"example-box\"><div class=\"label\">Check each region</div><p class=\"math-line\">Let \\(U=\\{1,2,3,4,5,6,7,8,9\\}\\), \\(A=\\{1,2,3,4,5\\}\\), and \\(B=\\{2,4,6,8\\}\\).</p><p class=\"math-line\">\\(A\\cup B=\\{1,2,3,4,5,6,8\\}\\)</p><p class=\"math-line\">\\(A\\cap B=\\{2,4\\}\\)</p><p class=\"math-line\">\\(A^c=\\{6,7,8,9\\}\\)</p><p class=\"math-line\">\\(A\\setminus B=\\{1,3,5\\}\\)</p></div><div class=\"tip\"><div class=\"label\">Common confusion</div><p class=\"math-line\">\\(A\\setminus B\\) and \\(B\\setminus A\\) usually differ. Union and intersection are commutative: \\(A\\cup B=B\\cup A\\) and \\(A\\cap B=B\\cap A\\). In a Venn diagram, name the region in words before shading it.</p></div>",
+      "masteryTargets": [
+        "M2.01"
+      ]
     },
     {
       "id": "faq-3",
       "category": "conceptual",
       "question": "What is the difference between 'and' and 'or' in mathematical language, and why does it matter for set theory?",
-      "answer": "<p>This is one of the most important distinctions in Section 2.1 — and one of the places where everyday English and mathematical language diverge significantly. Understanding this distinction is essential for reading and writing set notation correctly.</p><div class=\"example-box\"><div class=\"label\">Mathematical 'And' vs. 'Or'</div><p class=\"math-line\"><strong>Mathematical 'AND'</strong> = <em>both conditions must be true</em> → corresponds to <strong>intersection</strong> \\((A \\cap B)\\)</p><p class=\"math-line\">\"Elements that are in A <em>and</em> in B\" means they must be in both simultaneously.</p><p class=\"math-line\"><strong>Mathematical 'OR'</strong> = <em>at least one condition is true</em> → corresponds to <strong>union</strong> \\((A \\cup B)\\)</p><p class=\"math-line\">\"Elements that are in A <em>or</em> in B\" means they can be in either one or both. This is <em>inclusive or</em> — not the exclusive \"one or the other but not both\" of everyday speech.</p></div><div class=\"tip\"><p class=\"math-line\"><strong>Why this matters for teachers:</strong> Children use \"or\" in everyday speech to mean \"one or the other, not both.\" \"Do you want juice or water?\" implies a choice between the two. In mathematics, \"or\" is inclusive — a student in a set of kids who play soccer <em>or</em> basketball could play both. This linguistic shift is a source of genuine confusion and worth making explicit in your teaching.</p></div>"
+      "answer": "<p>In the set operations used in this chapter, <strong>and</strong> means that both conditions hold; <strong>or</strong> means that at least one condition holds.</p><div class=\"example-box\"><div class=\"label\">Inclusive “or”</div><p class=\"math-line\">If \\(A\\) is the set of students who play soccer and \\(B\\) is the set who play basketball, then \\(A\\cap B\\) contains students who play <em>both</em>; \\(A\\cup B\\) contains those who play either or both.</p><p class=\"math-line\">In conversation, “juice or water” can suggest choosing just one. In mathematics, the union includes the overlap. If the intent is “one but not both,” that condition must be stated explicitly.</p></div><div class=\"tip\"><div class=\"label\">Try this</div><p class=\"math-line\">Suppose Maya plays both sports. Is Maya in the union, the intersection, or both? <strong>Both</strong>—the intersection is contained within the union.</p></div>",
+      "masteryTargets": [
+        "M2.01"
+      ]
     },
     {
       "id": "faq-4",
       "category": "conceptual",
       "question": "What are the three ways numbers are used, and why does knowing them matter for teaching counting?",
-      "answer": "<p>Your textbook (Section 2.2) identifies three distinct uses of numbers — a distinction that is often overlooked in elementary instruction but is crucial for understanding what children are actually learning when they learn to count.</p><div class=\"example-box\"><div class=\"label\">Three Uses of Numbers (SLO 2.2)</div><p class=\"math-line\"><strong>Cardinal numbers</strong> — describe the quantity (how many) in a set. \"There are 4 children in the group.\" This is the most common elementary use, and it connects directly to cardinality and one-to-one correspondence.</p><p class=\"math-line\"><strong>Ordinal numbers</strong> — describe position or order. \"Sammy came in first place.\" \"She was the 5th person in line.\" The emphasis is on relative position, not quantity.</p><p class=\"math-line\"><strong>Identification numbers</strong> — serve as labels where only the sequence of symbols matters, not the value. Phone numbers, zip codes, Social Security numbers, jersey numbers. \"I work in suite 201\" — 201 is not bigger or smaller than anything here; it's just a label.</p></div><div class=\"tip\"><p class=\"math-line\"><strong>Teaching insight:</strong> Your textbook notes that children typically learn the <em>counting chant</em> first (reciting \"1, 2, 3…\"), then the <em>set method</em> (understanding that a larger number represents more objects), then the <em>number line</em> method. The chant is memorized before the meaning is understood — which is why children can often \"count to 10\" before they can accurately count 10 objects.</p></div>"
+      "answer": "<p>A <strong>number</strong> is an abstract quantity or position; a <strong>numeral</strong> is a written or spoken representation of a number. The meaning of a numerical label depends on its use.</p><div class=\"example-box\"><div class=\"label\">Three uses</div><p class=\"math-line\"><strong>Cardinal:</strong> “There are 4 blocks” tells how many blocks are in a collection.</p><p class=\"math-line\"><strong>Ordinal:</strong> “The fourth runner” tells a position in an ordering.</p><p class=\"math-line\"><strong>Identification:</strong> “Room 204” labels a place; the digits do not tell us how many rooms it contains.</p></div><div class=\"tip\"><div class=\"label\">What to notice with children</div><p class=\"math-line\">A child who recites counting words may still need practice matching one word to each object and understanding that the last count word gives the total. Counting sequence, one-to-one correspondence, and cardinality are related ideas, but children do not all acquire them in a single fixed sequence.</p></div>",
+      "masteryTargets": [
+        "M2.02"
+      ]
     },
     {
       "id": "faq-5",
       "category": "conceptual",
       "question": "How do different numeration systems compare, and what can we learn from studying them?",
-      "answer": "<p>Your textbook (Section 2.2) compares multiple historical numeration systems across six key attributes. Studying them is not trivia — it reveals <em>what makes our own system powerful</em> and helps future teachers explain place value at a deeper level (SLO 2.3).</p><div class=\"example-box\"><div class=\"label\">System Comparison Table (Section 2.2)</div><p class=\"math-line\">| System | Additive | Subtractive | Positional | Place Value | Zero |</p><p class=\"math-line\">| <strong>Tally</strong> | ✓ | — | — | — | — |</p><p class=\"math-line\">| <strong>Egyptian</strong> | ✓ | — | — | — | — |</p><p class=\"math-line\">| <strong>Roman</strong> | ✓ | ✓ | — | — | — |</p><p class=\"math-line\">| <strong>Mayan</strong> | ✓ | — | ✓ | ✓ | ✓ |</p><p class=\"math-line\">| <strong>Hindu-Arabic (ours)</strong> | ✓ | — | ✓ | ✓ | ✓ |</p></div><p>The Mayan system is remarkable — <em>one of only three civilizations in history to independently invent zero</em> (alongside Babylonia and India). Without zero as a placeholder, a positional system cannot work. Our base-10 system shares positional structure and zero with the Mayan system, making Mayan numerals an excellent bridge concept for deepening students' understanding of our own number system.</p><div class=\"tip\"><p class=\"math-line\"><strong>Early childhood connection:</strong> Before children understand place value, most naturally invent a tally-like system &mdash; one mark per object. Watching a kindergartner draw 14 tally marks instead of writing &ldquo;14&rdquo; is watching them independently arrive at the same additive, non-positional strategy the Egyptians and Romans used for centuries. This table isn&rsquo;t just history &mdash; it&rsquo;s a map of the stages many children pass through on the way to place value.</p></div>"
+      "answer": "<p>Comparing systems helps us distinguish <em>what quantity is represented</em> from the symbols and conventions used to write it. Different systems are effective for different purposes; the goal is to notice their mathematical structures, not to rank cultures.</p><div class=\"example-box\"><div class=\"label\">Comparing the taught conventions</div><table class=\"faq-compare-table\"><caption>Structural features of four numeration systems</caption><thead><tr><th scope=\"col\">System</th><th scope=\"col\">How it builds numerals</th><th scope=\"col\">Position</th><th scope=\"col\">Zero</th></tr></thead><tbody><tr><td>Egyptian</td><td>Additive, based on powers of ten</td><td>No positional place value</td><td>No zero digit in the taught notation</td></tr><tr><td>Roman</td><td>Typically additive with standardized subtractive pairs</td><td>Order affects interpretation; not a positional base</td><td>No zero digit in the taught notation</td></tr><tr><td>Maya (Long Count)</td><td>Dot–bar numeral values and modified vigesimal grouping</td><td>Position weights 1, 20, 360, 7,200, …</td><td>Zero glyph used</td></tr><tr><td>Hindu-Arabic</td><td>Digits represent multiples of powers of ten</td><td>Positional base ten</td><td>Zero as number and placeholder</td></tr></tbody></table></div><div class=\"tip\"><div class=\"label\">Try a concrete comparison</div><p class=\"math-line\">In the Egyptian system taught here, a quantity is represented by adding symbols for 100s, 10s, and 1s. In Roman numerals, \\(XLIX\\) represents 49 under the usual subtractive rules. In Hindu-Arabic numerals, \\(304\\) uses zero to hold the tens place.</p><p class=\"math-line\">The Maya Long Count is not identical to ordinary base twenty: its third position is worth 360, not 400.</p></div>",
+      "masteryTargets": [
+        "M2.03"
+      ]
     },
     {
       "id": "faq-6",
       "category": "conceptual",
       "question": "What makes the Hindu-Arabic numeration system so powerful compared to earlier systems?",
-      "answer": "<p>Your textbook (Section 2.3) identifies five key features of the Hindu-Arabic system — developed by Indian scholars around 800 BCE and transmitted to the Western world by Arabic mathematicians. These features explain why it became the dominant numeration system worldwide (SLO 2.4).</p><div class=\"example-box\"><div class=\"label\">Five Key Features of Hindu-Arabic (Section 2.3)</div><p class=\"math-line\"><strong>1. Ten symbols (digits):</strong> 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 — all numbers can be represented with just these ten.</p><p class=\"math-line\"><strong>2. Grouping by ten (base-10):</strong> Numbers are grouped in sets of ten, likely influenced by the human ten fingers.</p><p class=\"math-line\"><strong>3. Positional (place value):</strong> The value of a digit depends on its position. In 5984, the 5 represents 5 thousands — not just 5.</p><p class=\"math-line\"><strong>4. Zero as a placeholder:</strong> Zero allows the system to distinguish between 5, 50, 500, and 5000 using position alone. This was a revolutionary innovation.</p><p class=\"math-line\"><strong>5. Expanded form:</strong> Numbers can be decomposed as sums: \\(5984 = 5 \\times 1000 + 9 \\times 100 + 8 \\times 10 + 4 \\times 1\\)</p></div><div class=\"tip\"><p class=\"math-line\"><strong>For teachers:</strong> Many students learn to <em>name</em> place values (\"the 5 is in the thousands place\") without understanding the <em>multiplicative relationship</em> (\"there are 5984 ones, 598 tens, and 59 hundreds in 5984\"). True place value comprehension goes beyond labels to relationships. This deeper understanding is what your textbook and SLO 2.4 are targeting.</p></div>"
+      "answer": "<p>The Hindu-Arabic numeration system developed through mathematical work in South Asia and was transmitted and further developed across scholarly traditions. Rather than assign a single unsupported invention date, focus on its distinguishing mathematical structure.</p><div class=\"example-box\"><div class=\"label\">Base-ten structure</div><p class=\"math-line\">We use ten digits: 0 through 9. Each position to the left represents a group ten times as large as the position to its right.</p><p class=\"math-line\">For example, \\(5,984=5(10^3)+9(10^2)+8(10^1)+4(10^0)\\).</p><p class=\"math-line\">The zero digit is both a way of representing no groups in a particular position and a numeral for the number zero. For instance, 3,042 and 342 represent different quantities.</p></div><div class=\"tip\"><div class=\"label\">Place value means more than labels</div><p class=\"math-line\">In 5,984, the digit 9 represents 900. The same number contains 598 complete tens (with 4 ones remaining) or 59 complete hundreds (with 84 remaining). Distinguish the value of an individual digit from the number of complete groups contained in the whole quantity.</p></div>",
+      "masteryTargets": [
+        "M2.04"
+      ]
     },
     {
       "id": "faq-7",
       "category": "conceptual",
-      "question": "How does the Mayan numeration system work, and what makes it historically remarkable?",
-      "answer": "<p>Your textbook (Section 2.2) covers the Mayan system in detail — including photos from the Museo Nacional de Antropología in Mexico City taken by Dr. Romero himself. The Mayan system is one of the most sophisticated ancient numeration systems ever developed (SLO 2.3).</p><div class=\"example-box\"><div class=\"label\">How the Mayan System Works</div><p class=\"math-line\"><strong>Three symbols:</strong> dot (= 1), bar (= 5), shell glyph (= 0)</p><p class=\"math-line\"><strong>Vertical positional system:</strong> Read bottom to top. Each position multiplied by its place value.</p><p class=\"math-line\"><strong>Place values:</strong> 1 → 20 → 360 → 7,200 → 144,000 → …</p><p class=\"math-line\">Note the unusual jump from 20 to 360 (not 400): \\(18 \\times 20 = 360\\), believed to reflect their 360-day ceremonial calendar year.</p></div><div class=\"example-box\"><div class=\"label\">Conversion Example (Textbook Example 2.2.8a)</div><p class=\"math-line\">A three-level Mayan numeral with 14 in position 1, 0 in position 2, 11 in position 3:</p><p class=\"math-line\">\\(14 \\times 1 + 0 \\times 20 + 11 \\times 360 = 14 + 0 + 3960 = \\mathbf{3974}\\)</p></div><div class=\"tip\"><p class=\"math-line\"><strong>What makes it historically remarkable:</strong> The shell glyph was one of the earliest known uses of a symbol for zero — not just as \"nothing\" but as an active positional placeholder. This innovation, independently developed by the Maya, Babylonians, and Indians, is one of the most profound ideas in the history of mathematics.</p></div><div class=\"tip\"><p class=\"math-line\"><strong>Early childhood connection:</strong> The Mayan bar-for-five, dot-for-one system closely mirrors the tally-mark grouping many teachers already use &mdash; four lines with a fifth crossing through. Showing students the Mayan bar-and-dot system alongside their own five-groups tally marks helps them see that &ldquo;grouping by five&rdquo; isn&rsquo;t an arbitrary classroom rule &mdash; it&rsquo;s a strategy humans have independently invented more than once because it works.</p></div>"
+      "question": "How does the Maya numeration system work, and what makes it historically remarkable?",
+      "answer": "<p>Maya mathematicians used dots (one), bars (five), and a zero glyph. In this course we read the <strong>modified vigesimal Maya Long Count</strong> convention, with positions arranged vertically from bottom to top.</p><div class=\"example-box\"><div class=\"label\">Use the exact convention</div><p class=\"math-line\">Long Count place weights from bottom to top are 1, 20, 360, 7,200, 144,000, … . The third position is 18 groups of 20 (=360), not \\(20^2=400\\). An ordinary base-twenty system would instead use 1, 20, 400, … .</p><p class=\"math-line\">A three-position numeral with 14 at the bottom, 0 in the middle, and 11 at the top represents \\(14(1)+0(20)+11(360)=3,974\\).</p></div><div class=\"tip\"><div class=\"label\">History without mixing calendars</div><p class=\"math-line\">The Long Count uses a 360-day <em>tun</em>. That unit is not the same as the 365-day <em>Haab</em> solar calendar or the 260-day <em>Tzolk’in</em> cycle. Maya communities and mathematical traditions are part of living history, not merely a vanished civilization.</p></div><p>For historical context, see the <a href=\"https://maya.nmai.si.edu/calendar/calendar-system\" target=\"_blank\" rel=\"noopener noreferrer\">Smithsonian’s Maya calendar overview</a>.</p>",
+      "masteryTargets": [
+        "M2.03"
+      ]
     },
     {
       "id": "faq-8",
       "category": "conceptual",
       "question": "Why do we study other bases (like base 5 and base 2), and what does it help us understand about base 10?",
-      "answer": "<p>Your textbook (Section 2.3) is explicit: \"To gain a deeper understanding of our Hindu-Arabic system and the challenges children encounter when learning it, it can be helpful to examine alternative systems that use different bases.\" This is the entire point of studying other bases — not to use them, but to understand our own system more deeply (SLO 2.4).</p><div class=\"example-box\"><div class=\"label\">Base 5 — A One-Hand System</div><p class=\"math-line\">In base 5, numbers are grouped in sets of five. Available digits: 0, 1, 2, 3, 4 (never a 5 — when you reach 5, you regroup).</p><p class=\"math-line\">Place values: \\(5^0 = 1\\), \\(5^1 = 5\\), \\(5^2 = 25\\), \\(5^3 = 125\\) …</p><p class=\"math-line\">Example: \\(32_5 = 3 \\times 5 + 2 \\times 1 = 17_{10}\\). Read as \"three-two base five,\" never \"thirty-two.\"</p></div><div class=\"example-box\"><div class=\"label\">The Key Insight (SLO 2.4)</div><p class=\"math-line\">When you struggle to regroup in base 5, you experience what young children feel when learning regrouping (\"carrying\") in base 10. The structure is identical — only the grouping size changes.</p><p class=\"math-line\">Understanding that \\(17_{10} = 32_5\\) is the <em>same quantity</em> expressed in different numeration languages illuminates what place value actually means — not just in base 5, but in our own base 10.</p></div><div class=\"tip\"><p class=\"math-line\"><strong>For teachers:</strong> Base-ten blocks are base-5 blocks with a different grouping rule. A child who understands why \\(1 + 4 = 10_5\\) (one bundle of five plus nothing left over) truly understands regrouping — at a deeper level than a child who only knows that \\(6 + 7 = 13\\) by memorization.</p></div>"
+      "answer": "<p>Working in base two and base five makes the role of grouping and position visible. The same quantity can have different written numeral forms depending on the base.</p><div class=\"example-box\"><div class=\"label\">A shared structure</div><p class=\"math-line\">Base five uses only digits 0–4 and place weights 1, 5, 25, 125, … . Base two uses only digits 0–1 and weights 1, 2, 4, 8, … .</p><p class=\"math-line\">For example, \\(17_{10}=32_5=10001_2\\). Check: \\(3(5)+2(1)=17\\) and \\(1(16)+0(8)+0(4)+0(2)+1(1)=17\\).</p></div><div class=\"tip\"><div class=\"label\">Thinking like a future teacher</div><p class=\"math-line\">A base-five model can help an adult learner revisit why five units must be regrouped into one group of five. The same structure underlies regrouping in base ten. This is an analogy for reflecting on children’s learning, not a claim that all children experience the same difficulty.</p></div>",
+      "masteryTargets": [
+        "M2.04",
+        "M2.05"
+      ]
     },
     {
       "id": "faq-9",
       "category": "conceptual",
       "question": "How do sets connect to the concept of whole numbers and one-to-one correspondence?",
-      "answer": "<p>Your textbook (Section 2.2) establishes a foundational link: <strong>numbers are defined as the sizes of sets</strong>, and one-to-one correspondence is the mechanism by which we compare and define those sizes. This connection bridges the abstract concept of \"number\" with the concrete act of counting.</p><div class=\"example-box\"><div class=\"label\">From Sets to Numbers (Section 2.2)</div><p class=\"math-line\"><strong>One-to-one correspondence:</strong> Pairing each element of one set with exactly one element of another, with no element left over. If a perfect pairing exists, the sets are <em>equivalent</em> — they have the same number of elements.</p><p class=\"math-line\"><strong>Cardinal number:</strong> The cardinality of a set — how many elements it contains. The number 5 is what all sets with five elements have in common.</p><p class=\"math-line\"><strong>Ordering whole numbers:</strong> If set A can be put in one-to-one correspondence with a <em>proper subset</em> of set B, then the cardinality of A is less than the cardinality of B.</p></div><p>Your textbook includes a powerful video clip of a 4-year-old counting bears (Dr. Megan Franke, UCLA) to illustrate how children develop these concepts. The child demonstrates partial understanding — using the counting chant correctly but not yet fully grasping cardinality. This is a typical and important stage in number development, and understanding it helps future teachers meet students where they are.</p>"
+      "answer": "<p>For <strong>finite sets</strong>, a one-to-one correspondence pairs every element of one set with exactly one element of another, with none left over. The sets then have the same cardinality. Matching can compare quantities without relying on number names.</p><div class=\"example-box\"><div class=\"label\">From collections to numbers</div><p class=\"math-line\">Let \\(A=\\{a,b,c\\}\\) and \\(B=\\{1,2,3\\}\\). Pair \\(a\\leftrightarrow1\\), \\(b\\leftrightarrow2\\), \\(c\\leftrightarrow3\\). Both sets have three elements.</p><p class=\"math-line\">If one collection has an unmatched object after matching with a second finite collection, it has more elements. You can also count both collections and compare their cardinal numbers.</p></div><div class=\"caution\"><div class=\"label\">Important mathematical boundary</div><p class=\"math-line\">For infinite sets, a proper subset can have the same cardinality as the original set; for example, the natural numbers can be paired one-to-one with the positive even numbers. The finite-set comparison rule should not be stated without its finite assumption.</p></div>",
+      "masteryTargets": [
+        "M2.02"
+      ]
     },
     {
       "id": "faq-10",
       "category": "sticking-points",
       "question": "What is the difference between equal sets and equivalent sets, and why does the distinction matter?",
-      "answer": "<p>This is a very common source of confusion in Section 2.1, and your textbook addresses it directly.</p><div class=\"example-box\"><div class=\"label\">Equal vs. Equivalent (Section 2.1)</div><p class=\"math-line\"><strong>Equal sets</strong> contain exactly the same elements: \\(A = B\\) means every element of A is in B and vice versa.</p><p class=\"math-line\">Example: \\(\\{1, 2, 3\\} = \\{3, 1, 2\\}\\) — order doesn't matter in sets; these are equal.</p><p class=\"math-line\"><strong>Equivalent sets</strong> contain the same <em>number</em> of elements (same cardinality), but not necessarily the same elements. We write \\(A \\sim B\\).</p><p class=\"math-line\">Example: \\(\\{1, 2, 3\\} \\sim \\{a, b, c\\}\\) — both have 3 elements, so they are equivalent (but not equal).</p></div><div class=\"example-box\"><div class=\"label\">The Key Relationship</div><p class=\"math-line\">If two sets are <strong>equal</strong>, they are necessarily also <strong>equivalent</strong>.</p><p class=\"math-line\">If two sets are <strong>equivalent</strong>, they are <em>not necessarily</em> equal.</p><p class=\"math-line\">Your textbook explicitly: \"Christina says that if two sets are equal, then they must be equivalent. Kayla says if they are equivalent, they must be equal.\" Christina is correct; Kayla is not.</p></div>"
+      "answer": "<p>Equal sets contain exactly the same elements. Equivalent sets admit a one-to-one correspondence and have the same cardinality.</p><div class=\"example-box\"><div class=\"label\">Examples</div><p class=\"math-line\">\\(\\{1,2,3\\}=\\{3,1,2\\}\\) because listing order does not change the elements.</p><p class=\"math-line\">\\(\\{1,2,3\\}\\) and \\(\\{a,b,c\\}\\) are <strong>equivalent</strong> because their elements can be paired, but they are not equal because their elements differ.</p><p class=\"math-line\">Equal sets are always equivalent. Equivalent sets need not be equal. The pairing definition continues to work for infinite sets, though finite counting alone does not describe all infinite sizes.</p></div>",
+      "masteryTargets": [
+        "M2.01",
+        "M2.02"
+      ]
     },
     {
       "id": "faq-11",
       "category": "sticking-points",
       "question": "What are the most common mistakes when solving Venn diagram survey problems, and how can I avoid them?",
-      "answer": "<p>Three-set Venn diagram survey problems (like the meals, fruit, and grade problems in Section 2.1.3) follow a specific inside-out logic that students consistently get backwards. Your textbook's Problem Solving with Sets section walks through this systematically.</p><div class=\"example-box\"><div class=\"label\">The Inside-Out Rule</div><p class=\"math-line\">Always fill in the <strong>innermost region first</strong> (all three sets overlap), then work outward to two-set overlaps, then to single-set regions, then to the region outside all sets.</p><p class=\"math-line\">Reason: Each region's count depends on what's already been placed in more central regions. If you work outside-in, you'll double-count.</p></div><div class=\"example-box\"><div class=\"label\">Strategy Checklist</div><p class=\"math-line\">1. Label each region clearly before placing any numbers.</p><p class=\"math-line\">2. Start with the center (all three sets) and fill in that count first.</p><p class=\"math-line\">3. For each two-set overlap: subtract the three-set count from the given two-set count.</p><p class=\"math-line\">4. For each single-set region: subtract all overlap counts from the total for that set.</p><p class=\"math-line\">5. Check: all region counts should sum to the total surveyed.</p></div><div class=\"caution\"><p class=\"math-line\">⚠️ Most common error: using the given \"both A and B\" number directly as the two-set-only region, forgetting to subtract those in all three sets. The given overlap always includes everyone in the three-set center.</p></div>"
+      "answer": "<p>In an overlapping-set survey, labels such as “both A and B” normally include people who also belong to C. The diagram must separate those inclusive totals into disjoint regions so no participant is counted twice.</p><div class=\"example-box\"><div class=\"label\">A worked three-set survey</div><p class=\"math-line\">In a group of 40, 20 participate in A, 18 in B, and 16 in C. There are 8 in A and B, 7 in A and C, 6 in B and C, and 3 in all three. Each given pairwise total includes those in all three.</p><p class=\"math-line\"><strong>All three:</strong> 3. <strong>Exactly A∩B:</strong> 8−3=5. <strong>Exactly A∩C:</strong> 7−3=4. <strong>Exactly B∩C:</strong> 6−3=3.</p><p class=\"math-line\"><strong>Only A:</strong> 20−5−4−3=8. <strong>Only B:</strong> 18−5−3−3=7. <strong>Only C:</strong> 16−4−3−3=6.</p><p class=\"math-line\"><strong>At least one:</strong> 3+5+4+3+8+7+6=36. <strong>None:</strong> 40−36=4.</p></div><div class=\"tip\"><div class=\"label\">A useful check</div><p class=\"math-line\">Sum all eight nonoverlapping regions to recover the survey total. If the triple overlap is not directly supplied, you may need equations instead of a simple fill-in-from-the-center procedure.</p></div>",
+      "masteryTargets": [
+        "M2.01"
+      ]
     },
     {
       "id": "faq-12",
       "category": "sticking-points",
       "question": "What are the most common mistakes when converting between base 10 and other bases?",
-      "answer": "<p>Base conversion is one of the most procedurally error-prone skills in Chapter 2 (SLO 2.4). The errors are consistent and preventable.</p><div class=\"example-box\"><div class=\"label\">Converting Base 10 → Base 5</div><p class=\"math-line\">Divide by 5 repeatedly; collect remainders from bottom to top (last remainder is the leftmost digit).</p><p class=\"math-line\">Example: \\(17_{10} \\to\\) base 5</p><p class=\"math-line\">\\(17 \\div 5 = 3\\) remainder \\(2\\)</p><p class=\"math-line\">\\(3 \\div 5 = 0\\) remainder \\(3\\)</p><p class=\"math-line\">Read remainders bottom-up: \\(17_{10} = 32_5\\)</p></div><div class=\"caution\"><p class=\"math-line\">⚠️ <strong>Three most common errors:</strong></p><p class=\"math-line\">1. Reading remainders top-down instead of bottom-up → gives the wrong digit order</p><p class=\"math-line\">2. Using a digit that doesn't exist in the target base (e.g., writing a 5 in base 5) → impossible; 5 in base 5 is the same as 10 in base 5</p><p class=\"math-line\">3. Reading \\(32_5\\) as \"thirty-two\" → always say \"three-two base five\" — the place values are completely different</p></div><div class=\"example-box\"><div class=\"label\">Converting Base 5 → Base 10</div><p class=\"math-line\">Multiply each digit by its place value and sum: \\(32_5 = 3 \\times 5 + 2 \\times 1 = 15 + 2 = 17_{10}\\) ✓</p></div>"
+      "answer": "<p>The most common errors are using a digit that is not allowed in the base, reversing the order of remainders, and losing positions that have a zero digit.</p><div class=\"example-box\"><div class=\"label\">Base ten into base five</div><p class=\"math-line\">\\(17\\div5=3\\) remainder 2; \\(3\\div5=0\\) remainder 3. Read the remainders from the last quotient step back to the first: \\(17_{10}=32_5\\).</p><p class=\"math-line\">Check by expanded notation: \\(3(5)+2(1)=17\\).</p></div><div class=\"example-box\"><div class=\"label\">Base ten into base two</div><p class=\"math-line\">\\(21_{10}=10101_2\\) because \\(1(16)+0(8)+1(4)+0(2)+1(1)=21\\). The zero positions matter.</p><p class=\"math-line\">To convert back, multiply each digit by its base-place weight and add. Valid base-five digits are 0–4; valid base-two digits are 0–1.</p></div><div class=\"tip\"><div class=\"label\">Strategy</div><p class=\"math-line\">Before accepting any answer, check the allowed digits, the powers of the base, and the result of the reverse conversion. Explain the grouping rather than relying only on a calculator.</p></div>",
+      "masteryTargets": [
+        "M2.05"
+      ]
     },
     {
       "id": "faq-13",
       "category": "sticking-points",
       "question": "Roman numerals seem straightforward — what's the most confusing part for students?",
-      "answer": "<p>Roman numerals are taught in grades 3–5 and appear in clocks, movie credits, Super Bowl titles, and textbook prefaces. The system is mostly additive, but the subtractive principle is where students consistently make errors (SLO 2.3).</p><div class=\"example-box\"><div class=\"label\">The Subtractive Principle</div><p class=\"math-line\">For all numbers <em>except</em> those containing 4 or 9: add the symbols left to right, greatest to smallest.</p><p class=\"math-line\">For numbers containing 4 or 9: a smaller symbol placed <em>before</em> a larger symbol means subtraction.</p><p class=\"math-line\">\\(IV = 5 - 1 = 4\\) \\(\\quad\\) \\(IX = 10 - 1 = 9\\) \\(\\quad\\) \\(XL = 50 - 10 = 40\\) \\(\\quad\\) \\(CD = 500 - 100 = 400\\)</p></div><div class=\"caution\"><p class=\"math-line\">⚠️ <strong>The textbook's key signal:</strong> \"When you see a Roman character out of order (smaller before larger), that is your cue to subtract.\" This out-of-order detection is the core reading skill.</p></div><div class=\"tip\"><p class=\"math-line\"><strong>For teachers:</strong> Roman children would have struggled with the same reversal confusion modern children face with digits (confusing 13 and 31, 27 and 72). Why? Because both systems rely on <em>position</em> to determine value — a profound structural parallel that connects Roman numerals to place value instruction.</p></div>"
+      "answer": "<p>The modern classroom convention for Roman numerals uses seven basic symbols: I=1, V=5, X=10, L=50, C=100, D=500, and M=1,000. It is largely additive, with specific subtraction conventions—not an arbitrary “smaller before larger” rule.</p><div class=\"example-box\"><div class=\"label\">Standard subtractive pairs</div><p class=\"math-line\">\\(IV=4\\), \\(IX=9\\), \\(XL=40\\), \\(XC=90\\), \\(CD=400\\), and \\(CM=900\\). For example, \\(XLIX=40+9=49\\).</p><p class=\"math-line\">Do not treat arbitrary pairs such as IL as standard 49; write XLIX under the taught convention.</p></div><div class=\"caution\"><div class=\"label\">Distinguish from base-ten place value</div><p class=\"math-line\">Roman order can change whether symbols are added or subtracted, but Roman numerals do not assign fixed powers-of-ten place weights to their positions. In 49, the 4 represents four tens; in XLIX, X and L are symbols with fixed values used in a subtractive pair.</p></div>",
+      "masteryTargets": [
+        "M2.03"
+      ]
     },
     {
       "id": "faq-14",
       "category": "connections",
       "question": "How does set theory connect to the way young children learn to count and understand numbers?",
-      "answer": "<p>Your textbook traces a direct line from set theory to early childhood number development — and understanding this progression is essential for future teachers (SLO 2.2).</p><div class=\"example-box\"><div class=\"label\">The Progression from Sets to Numbers</div><p class=\"math-line\"><strong>Stage 1 — Counting chant:</strong> Children memorize \"1, 2, 3, 4, 5…\" as a sequence without necessarily understanding what the numbers mean. This comes first.</p><p class=\"math-line\"><strong>Stage 2 — One-to-one correspondence:</strong> Children learn to pair one number word with each object counted. This is the conceptual foundation of cardinality.</p><p class=\"math-line\"><strong>Stage 3 — Cardinality principle:</strong> Children understand that the last number said in counting represents the total quantity of the set — not just a position in the chant.</p><p class=\"math-line\"><strong>Stage 4 — Set comparison:</strong> Children can compare two sets (\"which has more?\") by direct matching, counting, or visual estimation.</p></div><p>Your textbook includes a video of a 4-year-old counting bears (Dr. Megan Franke, UCLA) that illustrates a child at the boundary between stages 2 and 3 — able to produce the count but not yet solid on the cardinality principle. Recognizing this stage helps you design instruction that meets children where they are, rather than assuming they understand something they have only memorized.</p>"
+      "answer": "<p>Counting and collection comparison develop through related ideas that can overlap rather than a universal sequence of rigid stages.</p><div class=\"example-box\"><div class=\"label\">Four things to notice</div><p class=\"math-line\"><strong>Number-word sequence:</strong> Can the child say counting words in a consistent order?</p><p class=\"math-line\"><strong>One-to-one correspondence:</strong> Does each object receive one count word?</p><p class=\"math-line\"><strong>Cardinality:</strong> Does the child understand that the last count word gives the total number in the collection?</p><p class=\"math-line\"><strong>Comparison:</strong> Can the child justify which collection contains more through matching, counting, or another representation?</p></div><div class=\"tip\"><div class=\"label\">Teaching response</div><p class=\"math-line\">Invite a child to count six blocks, then ask “How many altogether?” and “How do you know?” Rather than diagnosing the child from one clip or performance, listen for what their actions and explanations show and design a follow-up question.</p></div>",
+      "masteryTargets": [
+        "M2.02"
+      ]
     },
     {
       "id": "faq-15",
       "category": "connections",
       "question": "How do numeration systems connect to the place value understanding that elementary students need?",
-      "answer": "<p>This is the central transfer goal of Chapter 2: studying <em>other</em> numeration systems to deepen understanding of our <em>own</em>. Your textbook makes this explicit in its Learning That Transfers section — the goal is \"flexible reasoning skills that allow students to understand and explain mathematical structures\" (Section 2.2).</p><div class=\"example-box\"><div class=\"label\">The Place Value Challenge Elementary Students Face</div><p class=\"math-line\">Many students see 435 as \"four, three, five\" rather than recognizing it as four <em>hundreds</em>, three <em>tens</em>, and five <em>ones</em>. They focus on labels rather than the multiplicative relationships between positions.</p><p class=\"math-line\">True place value comprehension: understanding that in 576, the 7 doesn't just represent \"seven tens\" — it means there are <em>57 tens</em> within 576. This is a profound idea that most elementary students never encounter explicitly.</p></div><div class=\"tip\"><p class=\"math-line\"><strong>How other bases build this understanding:</strong> When a student converts \\(17_{10} = 32_5\\), they must think multiplicatively about position. When they see that the \"3\" in \\(32_5\\) represents three bundles of five (not three tens), they are forced to confront what place value actually means — making their understanding of our base-10 system much more explicit and transferable.</p></div>"
+      "answer": "<p>Place value includes three connected ideas: groups of the base, the position of each digit, and the role of zero in keeping those positions.</p><div class=\"example-box\"><div class=\"label\">Digit value versus complete groups</div><p class=\"math-line\">In 576, the digit 7 is in the tens place and represents 70. Separately, the whole quantity 576 contains 57 complete groups of ten with 6 ones left over. Those are different mathematical statements.</p><p class=\"math-line\">In 3,042, zero indicates no hundreds. Removing it gives 342; the other digits shift places and change value.</p></div><div class=\"tip\"><div class=\"label\">Why study other bases?</div><p class=\"math-line\">\\(101_2=5\\), \\(101_5=26\\), and \\(101_{10}=101\\). Each numeral uses the same digit sequence but the leftmost 1 is worth \\(2^2\\), \\(5^2\\), or \\(10^2\\). This helps future teachers focus on the meaning of place, not only its name.</p></div>",
+      "masteryTargets": [
+        "M2.04",
+        "M2.05"
+      ]
     },
     {
       "id": "faq-16",
       "category": "connections",
       "question": "How does the number system comparison in Chapter 2 connect to mathematical thinking from Chapter 1?",
-      "answer": "<p>Chapter 2 is Chapter 1's problem-solving framework applied to a specific mathematical domain. The connections are direct and intentional.</p><div class=\"example-box\"><div class=\"label\">Chapter 1 → Chapter 2 Connections</div><p class=\"math-line\"><strong>Look for a Pattern:</strong> The number systems table (additive, subtractive, positional, place value, zero) is a pattern-recognition activity — identifying what features each system has and doesn't have, and what those differences mean for computation.</p><p class=\"math-line\"><strong>Solve a Simpler Problem:</strong> The entire purpose of studying base-5 and base-2 is to work with simpler versions of our own system — fewer digits, smaller numbers — to see the structure more clearly.</p><p class=\"math-line\"><strong>Inductive → Deductive Reasoning:</strong> Noticing that \\(1, 2, 3, 4, 10_5, 11_5, 12_5\\ldots\\) follows a pattern (induction) leads to understanding <em>why</em> base-5 works the way it does (deduction from the definition of positional systems).</p><p class=\"math-line\"><strong>Mathematics as Language:</strong> Numeration systems are literally mathematical languages — different ways of writing the same quantities using different symbols and rules. This is SLO 1.4 applied to Chapter 2's content.</p></div>"
+      "answer": "<p>Chapter 2 puts mathematical reasoning from Chapter 1 into action: interpreting language carefully, representing relationships, finding patterns, testing conjectures, and justifying why procedures work.</p><div class=\"example-box\"><div class=\"label\">Reasoning across chapters</div><p class=\"math-line\"><strong>Use representations:</strong> A Venn diagram displays membership relationships, while a place-value chart displays grouping.</p><p class=\"math-line\"><strong>Look for structure:</strong> The counts 1, 2, 3, 4, 10, 11, … in base five illustrate a regrouping pattern.</p><p class=\"math-line\"><strong>Explain a rule:</strong> Instead of assuming a pattern always continues, use the definition of base five to justify why every digit is between 0 and 4 and why one more than 4 is written \\(10_5\\).</p><p class=\"math-line\"><strong>Question an explanation:</strong> A rule that works for finite sets may not carry over to infinite sets. Good reasoning names assumptions.</p></div><div class=\"tip\"><div class=\"label\">Future-teacher reflection</div><p class=\"math-line\">Two children may reach the same numerical answer using different representations. A useful teacher question is, “What does each strategy reveal, and how can we connect them?”</p></div>",
+      "masteryTargets": [
+        "M2.01",
+        "M2.03",
+        "M2.05"
+      ]
+    },
+    {
+      "id": "faq-17",
+      "category": "sticking-points",
+      "question": "Why does zero matter in a number such as 3,042?",
+      "answer": "<p>Zero is not a dispensable digit. In positional notation it marks a position with no groups, so the other digits keep their intended place values.</p><div class=\"example-box\"><div class=\"label\">A child says the zero does not matter</div><p class=\"math-line\">A child writes 3,042 and says, “Zero means nothing, so I can leave it out.” Ask the child to model 3 thousands, 0 hundreds, 4 tens, and 2 ones with a place-value chart or blocks.</p><p class=\"math-line\">Removing the zero gives 342, not 3,042. The 3 now represents 300 instead of 3,000. Compare both quantities and ask the child to explain the change.</p></div><div class=\"tip\"><div class=\"label\">Teacher move</div><p class=\"math-line\">Do not just correct the numeral. Ask, “Where are the hundreds?” or “What would your model look like if you removed the empty hundreds column?” This links the symbol to the grouping structure.</p></div>",
+      "masteryTargets": [
+        "M2.04"
+      ]
+    },
+    {
+      "id": "faq-18",
+      "category": "sticking-points",
+      "question": "How can 101 mean different quantities in base two, base five, and base ten?",
+      "answer": "<p>Begin by writing each numeral in expanded notation. Then calculate the represented quantity in base ten. This avoids asking learners to “convert” a numeral that is already written in base ten.</p><div class=\"example-box\"><div class=\"label\">Same digits, different quantities</div><p class=\"math-line\">\\(101_2=1(2^2)+0(2^1)+1(2^0)=5\\).</p><p class=\"math-line\">\\(101_5=1(5^2)+0(5^1)+1(5^0)=26\\).</p><p class=\"math-line\">\\(101_{10}=1(10^2)+0(10^1)+1(10^0)=101\\).</p></div><div class=\"tip\"><div class=\"label\">What makes the difference?</div><p class=\"math-line\">The digit sequence is identical, but each place is a power of a different base. The base determines the quantity, so a numeral without its context can be ambiguous. This parallels Exercise 14 in Section 2.3.1.</p></div>",
+      "masteryTargets": [
+        "M2.05"
+      ]
+    },
+    {
+      "id": "faq-19",
+      "category": "connections",
+      "question": "How can I compare two whole numbers using two different representations?",
+      "answer": "<p>For finite collections, comparing whole numbers should involve reasoning about quantities, not only reciting which numeral comes later in the counting sequence.</p><div class=\"example-box\"><div class=\"label\">Two ways to compare 28 and 32</div><p class=\"math-line\"><strong>Method 1—place value:</strong> 32 has three tens and two ones, while 28 has two tens and eight ones. Because three tens are more than two tens, 32 is greater.</p><p class=\"math-line\"><strong>Method 2—matching or number line:</strong> Match 28 objects in each collection and notice four objects remain in the 32 collection; equivalently, 32 is four steps to the right of 28 on a number line.</p><p class=\"math-line\">Both methods justify \\(28<32\\), but one highlights place-value groups and the other highlights comparison of quantities or positions.</p></div><div class=\"tip\"><div class=\"label\">Future-teacher prompt</div><p class=\"math-line\">Ask a child to use a different representation to justify the same comparison. What does the second method make visible that the first does not?</p></div>",
+      "masteryTargets": [
+        "M2.02"
+      ]
     }
   ],
   "videos": [
@@ -105,7 +186,7 @@
       "id": "vid-1",
       "title": "Common Symbols in Set Theory",
       "url": "https://www.youtube.com/watch?v=dosdysRAht0",
-      "description": "Math Videos That Motivate explores the core set theory vocabulary — sets, universal sets, union (or), intersection (and), and complements — with clear examples of each symbol and how they appear in Venn diagrams (SLO 2.1).",
+      "description": "Math Videos That Motivate explores the core set theory vocabulary — sets, universal sets, union (or), intersection (and), and complements — with clear examples of each symbol and how they appear in Venn diagrams (M2.01).",
       "category": "sets-logic",
       "relatedFaqs": [
         "faq-2",
@@ -116,7 +197,7 @@
       "id": "vid-2",
       "title": "Venn Diagram Example: TV and Computer",
       "url": "https://www.youtube.com/watch?v=g_MWPzSLmjs",
-      "description": "Math Videos That Motivate walks through a concrete Venn diagram survey problem — how many households have both a TV and a Computer — modeling the problem-solving approach used in Section 2.1.3 of your textbook (SLO 2.1).",
+      "description": "Math Videos That Motivate walks through a concrete Venn diagram survey problem — how many households have both a TV and a Computer — modeling the problem-solving approach used in Section 2.1.3 of your textbook (M2.01).",
       "category": "sets-logic",
       "relatedFaqs": [
         "faq-2",
@@ -127,7 +208,7 @@
       "id": "vid-3",
       "title": "MfEST 1 Section 2.2 Set Basics",
       "url": "https://www.youtube.com/watch?v=NNJcKevb-kA",
-      "description": "Gary Parker introduces the foundational vocabulary of set theory in the Math for Elementary School Teachers context — definitions, notation, and the relationship between sets and whole numbers (SLO 2.1 & 2.2).",
+      "description": "Gary Parker introduces the foundational vocabulary of set theory in the Math for Elementary School Teachers context — definitions, notation, and the relationship between sets and whole numbers (M2.01–M2.02).",
       "category": "sets-logic",
       "relatedFaqs": [
         "faq-1",
@@ -138,7 +219,7 @@
       "id": "vid-4",
       "title": "MfEST 1 Section 2.3 Set Operations",
       "url": "https://www.youtube.com/watch?v=GYLj3UUsBR8",
-      "description": "Gary Parker works through union, intersection, complement, and set difference — with the worked examples from Section 2.1 of your textbook, including multi-step problems that combine operations (SLO 2.1).",
+      "description": "Gary Parker works through union, intersection, complement, and set difference — with examples of the operations and multi-step problems that combine them (M2.01).",
       "category": "sets-logic",
       "relatedFaqs": [
         "faq-2",
@@ -150,7 +231,7 @@
       "id": "vid-5",
       "title": "The Egyptian Numeration System",
       "url": "https://www.youtube.com/watch?v=7Y6FVfOFaGA",
-      "description": "Math Videos That Motivate explains the Egyptian hieroglyphic numeration system — an additive, non-positional system that makes the power of place value and zero visible by contrast (SLO 2.3).",
+      "description": "Math Videos That Motivate explains the Egyptian hieroglyphic numeration system — an additive, non-positional system that makes the power of place value and zero visible by contrast (M2.03).",
       "category": "numeration",
       "relatedFaqs": [
         "faq-5",
@@ -161,7 +242,7 @@
       "id": "vid-6",
       "title": "What Does Base 10 Mean?",
       "url": "https://www.youtube.com/watch?v=fSAEi3Uoc4M",
-      "description": "Math Videos That Motivate unpacks what 'base 10' actually means — why our number system is structured this way, and what the base tells us about grouping and place value. Essential conceptual grounding before base conversion (SLO 2.4).",
+      "description": "Math Videos That Motivate unpacks what 'base 10' actually means — why our number system is structured this way, and what the base tells us about grouping and place value. Essential conceptual grounding before base conversion (M2.04–M2.05).",
       "category": "numeration",
       "relatedFaqs": [
         "faq-6",
@@ -172,7 +253,7 @@
       "id": "vid-7",
       "title": "What's the Deal with Math in Other Bases?",
       "url": "https://www.youtube.com/watch?v=Xc7v_3VcP-s",
-      "description": "Math Videos That Motivate explains WHY we study other base systems — connecting the experience of struggling with base-5 to the challenge elementary students face when learning base-10 place value. The conceptual motivation for all of Section 2.3 (SLO 2.4).",
+      "description": "Math Videos That Motivate explains WHY we study other base systems — connecting the experience of struggling with base-5 to the challenge elementary students face when learning base-10 place value. The conceptual motivation for all of Section 2.3 (M2.04–M2.05).",
       "category": "numeration",
       "relatedFaqs": [
         "faq-8",
@@ -183,7 +264,7 @@
       "id": "vid-8",
       "title": "Base 4 Math - Candy Factory Problem",
       "url": "https://www.youtube.com/watch?v=jWaQett5TZs",
-      "description": "Instructor-selected supplementary video for Chapter 2 numeration or set theory content.",
+      "description": "Optional enrichment: another example of a positional system. Base four is beyond the required base-two and base-five conversions in M2.05.",
       "category": "numeration",
       "relatedFaqs": [
         "faq-5",
@@ -196,7 +277,7 @@
       "id": "app-1",
       "title": "Venn Diagram Set Solver",
       "url": "https://venndiagramsetsolver.netlify.app/",
-      "description": "An AI-powered Venn diagram explorer for set theory practice — enter sets and operations to visualize unions, intersections, complements, and differences interactively. Built to support the problem-solving activities in Section 2.1.3 (SLO 2.1).",
+      "description": "Explore unions, intersections, complements, and differences through diagrams (M2.01). Check any AI-generated explanation independently against your textbook.",
       "relatedFaqs": [
         "faq-2",
         "faq-3",
@@ -207,7 +288,7 @@
       "id": "app-2",
       "title": "Mayan Number Explorer",
       "url": "https://mayannumerals.netlify.app/",
-      "description": "A comprehensive interactive tool for the Mayan numeration system — with a converter, practice problems, place value reference, and historical context sections. Built specifically for Math 204 Section 2.2 and contains the exact textbook examples (2.2.8a). Supports SLO 2.3.",
+      "description": "Explore Maya numerals and place values (M2.03). IMPORTANT: Check that the selected convention is the course Long Count with weights 1, 20, 360, 7,200, …; an ordinary base-twenty converter is not interchangeable.",
       "relatedFaqs": [
         "faq-5",
         "faq-7"
@@ -217,7 +298,7 @@
       "id": "app-3",
       "title": "Base Conversion Practice",
       "url": "https://baseconversion.netlify.app/",
-      "description": "Randomized base conversion practice (base 2 and base 5 → base 10) with immediate feedback. Use after working through Section 2.3's conversion methods to build fluency in reading and interpreting non-decimal place values (SLO 2.4).",
+      "description": "Practice converting from bases two and five to base ten, with feedback (M2.05). Pair with the Base Explorer for the reverse direction.",
       "relatedFaqs": [
         "faq-8",
         "faq-12"
@@ -227,11 +308,22 @@
       "id": "app-4",
       "title": "Base 5 Arithmetic Practice",
       "url": "https://base5arithmetic.netlify.app/",
-      "description": "Practice adding and subtracting in base 5 — the most direct way to experience what regrouping really means and why place value works the way it does. Built for Math 204 Section 2.3 (SLO 2.4).",
+      "description": "Optional enrichment: practice base-five addition and subtraction to explore regrouping. These operations are not separate M2.05 mastery requirements.",
       "relatedFaqs": [
         "faq-8",
         "faq-12",
         "faq-15"
+      ]
+    },
+    {
+      "id": "app-5",
+      "title": "Base Explorer — Base Ten to Bases Two and Five",
+      "url": "https://base10converter.netlify.app/",
+      "description": "Explore base-ten-to-base-two and base-ten-to-base-five conversions with place-value models, powers, and repeated division (M2.05).",
+      "relatedFaqs": [
+        "faq-8",
+        "faq-12",
+        "faq-18"
       ]
     }
   ],
@@ -250,24 +342,29 @@
       {
         "id": "prompt-3",
         "title": "Help Me Understand Base Conversion",
-        "prompt": "I'm learning to convert between base 10 and other bases (especially base 5 and base 2) in Chapter 2 of my Math for Elementary Teachers textbook (Dr. Romero, Santa Ana College). I understand the steps but I keep making mistakes — usually with digit order or using impossible digits. Can you give me five conversion problems (some base 10 → base 5, some base 5 → base 10), let me try each one, and then explain exactly where I went wrong if I made an error? I also want to understand conceptually what the conversion tells us about place value."
+        "prompt": "I am studying M2.05 in Math 204 at Santa Ana College. Please guide me, one step at a time, through conversions in both directions between base ten and bases two and five. Include an example requiring an interior zero digit. Let me explain the grouping or powers of the base and do not reveal the result until I attempt it. Afterward, ask me to check by converting back."
       },
       {
         "id": "prompt-4",
         "title": "Compare the Ancient Numeration Systems",
-        "prompt": "My Math for Elementary Teachers textbook (Dr. Romero, Santa Ana College) covers several numeration systems in Chapter 2: Tally, Egyptian, Roman, Mayan, and Hindu-Arabic. I need to be able to compare them along the attributes of additive, subtractive, positional, place value, and zero. Can you quiz me on this comparison — ask me about one system at a time, let me identify its attributes, then give me feedback? I especially want to understand WHY the Mayan system was so sophisticated and what made the invention of zero so significant."
+        "prompt": "I am studying M2.03 in Math 204 at Santa Ana College. Quiz me on Egyptian, Roman, Maya, and Hindu-Arabic numeration systems. For Maya problems, use only the modified vigesimal Long Count convention (1, 20, 360, 7,200, ...), not ordinary powers of 20, and identify its distinction from other Maya counting contexts. Avoid unsupported claims about who first invented zero. Ask one question at a time and check my reasoning."
       },
       {
         "id": "prompt-5",
         "title": "Connect Set Theory to How Children Learn to Count",
-        "prompt": "My Math for Elementary Teachers textbook (Dr. Romero, Santa Ana College) says in Chapter 2 that set theory is the foundation for how young children develop number sense. I want to understand this connection deeply — not just theoretically, but in terms of what I'll actually see in a classroom. Can you explain: What is one-to-one correspondence and why does it matter? What is the cardinality principle and when do children typically develop it? How do the three uses of numbers (cardinal, ordinal, identification) show up in early childhood? Give me examples from the elementary classroom for each."
+        "prompt": "I am studying M2.02 as a future elementary teacher. Help me observe the distinction between reciting number words, one-to-one correspondence, the cardinality principle, and cardinal versus ordinal versus identification uses. Give me short hypothetical classroom scenarios and ask what the child seems to understand, without making a diagnosis from a single observation."
+      },
+      {
+        "id": "prompt-6",
+        "title": "Help Me Explain a Child’s Zero Misconception",
+        "prompt": "I am preparing to teach place value for M2.04. A hypothetical student writes 3,042 and says the zero can be deleted. Be an instructional coach: ask me how I would respond with a place-value chart or base-ten blocks, then challenge me to distinguish the value of the digit 4 from the number of complete tens in 3,042. Do not give me a script before I try."
       }
     ],
     "open": [
       {
         "id": "open-1",
         "title": "Explore Something You're Curious About",
-        "prompt": "Use the AI tool of your choice. Start by describing something from Chapter 2 (Sets, Counting & Numeration) that you're confused about, curious about, or want to understand more deeply — a set operation that tripped you up, a numeration system that surprised you, a conversion that didn't make sense, or a question about what this chapter means for your future students. Ask the AI to help you explore it. Share what you learned, what surprised you, and one question you still have."
+        "prompt": "Use the AI tool of your choice. Start by describing something from Chapter 2 (Sets, Counting & Numeration) that you're confused about, curious about, or want to understand more deeply — a set operation that tripped you up, a numeration system that surprised you, a conversion that didn't make sense, or a question about what this chapter means for your future students. Ask the AI to help you explore it. Share what you learned, what surprised you, and one question you still have. Ask the AI to name assumptions, provide one counterexample where appropriate, and explain how you could verify its answer against the textbook."
       }
     ]
   }

@@ -134,6 +134,10 @@
     border-radius: 3px 3px 0 0;
   }
 
+  .hub-footer { max-width: 860px; margin: 1rem auto 3rem; padding: 1.25rem 1.5rem; border-top: 1px solid var(--border); font-size: 0.83rem; color: var(--text-secondary); }
+  .hub-footer p { margin-bottom: 0.65rem; }
+  .hub-footer a { color: var(--orange); }
+
   .main-content {
     max-width: 860px;
     margin: 0 auto;
@@ -193,6 +197,12 @@
     transition: background 0.15s;
   }
   .accordion-trigger:hover { background: var(--teal-light); }
+  .faq-targets { display: block; font-size: 0.73rem; font-weight: 600; color: var(--teal); margin-top: 0.3rem; }
+  .faq-compare-table { border-collapse: collapse; width: 100%; margin: 0.75rem 0; font-size: 0.85rem; }
+  .faq-compare-table caption { text-align: left; font-weight: 700; margin-bottom: 0.5rem; }
+  .faq-compare-table th, .faq-compare-table td { border: 1px solid var(--border); padding: 0.55rem; vertical-align: top; }
+  .faq-compare-table th { background: var(--teal-light); text-align: left; }
+  @media (max-width: 640px) { .faq-compare-table { display: block; overflow-x: auto; } }
   .accordion-trigger .chevron {
     width: 20px;
     height: 20px;
@@ -202,6 +212,7 @@
   }
   .accordion-trigger[aria-expanded="true"] .chevron { transform: rotate(180deg); }
   .accordion-panel { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+  .accordion-panel[hidden] { display: none !important; }
   .accordion-panel-inner {
     padding: 0 1.25rem 1.25rem;
     font-size: 0.93rem;
@@ -354,7 +365,11 @@
   @media (max-width: 640px) {
     .tab-nav { overflow-x: auto; padding: 0 1rem; }
     .tab-btn { padding: 0.75rem 0.9rem; font-size: 0.82rem; }
-    .main-content { padding: 1rem; }
+    .hub-footer { max-width: 860px; margin: 1rem auto 3rem; padding: 1.25rem 1.5rem; border-top: 1px solid var(--border); font-size: 0.83rem; color: var(--text-secondary); }
+  .hub-footer p { margin-bottom: 0.65rem; }
+  .hub-footer a { color: var(--orange); }
+
+  .main-content { padding: 1rem; }
     .page-header { padding: 1.75rem 1rem 1.5rem; }
     .resource-grid { grid-template-columns: 1fr; }
   }
@@ -369,10 +384,10 @@
 
 <header class="page-header" role="banner">
   <div class="header-inner">
-    <p class="section-label" aria-hidden="true">Section 2.1-2.4</p>
+    <p class="section-label" aria-hidden="true">Chapter 2 · Sections 2.1–2.3</p>
     <h1>Sets, Counting & Numeration: Connecting Early Math to Advanced Ideas</h1>
     <p class="learning-objective">
-      <strong>Learning Objective:</strong> Define and manipulate sets using union, intersection, and complement; compare ancient and modern numeration systems; and convert between bases — building the conceptual foundations that connect early childhood number sense to the structure of our base-ten system.
+      <strong>Chapter focus:</strong> Use sets and correspondence to reason about quantity (M2.01–M2.02), compare numeration systems (M2.03), explain base-ten place value (M2.04), and convert between base ten and bases two and five (M2.05).
     </p>
   </div>
 </header>
@@ -387,7 +402,7 @@
 <main id="main" class="main-content">
 
   <div class="tab-panel active" id="panel-faq" role="tabpanel" aria-labelledby="tab-faq">
-    <p class="section-intro">Common questions about this section, organized by type. Click any question to reveal the answer.</p>
+    <p class="section-intro">Chapter 2 questions organized by purpose. Select a question to reveal its answer, and use its mastery target to return to the corresponding textbook lesson and practice.</p>
 
     <section class="faq-category" aria-label="Conceptual clarity questions">
       <div class="category-header">
@@ -428,11 +443,17 @@
   </div>
 
   <div class="tab-panel" id="panel-videos" role="tabpanel" aria-labelledby="tab-videos">
-    <p class="section-intro">Video explanations and walkthroughs for this section, curated from <a href="https://www.mathispower4u.com" target="_blank" rel="noopener noreferrer" style="color:var(--orange);font-weight:600;">Mathispower4u</a> by James Sousa.</p>
+    <p class="section-intro">Supplementary video explanations from different educators. Individual titles and links identify the resource. The revised textbook remains the reference for course-specific conventions and mastery targets.</p>
     <div id="videos-grid"></div>
   </div>
 
 </main>
+
+<footer class="hub-footer" aria-label="Resource credits and privacy notes">
+  <p><strong>AI editorial disclosure:</strong> OpenAI's ChatGPT assisted with mathematical review, revised FAQ explanations, and mastery alignment in this draft. The course author directs the instructional design and retains responsibility for final review and publication.</p>
+  <p><strong>Privacy:</strong> When using external AI prompts or linked apps, do not enter real student records or other personal information. Third-party resources have their own privacy and accessibility practices.</p>
+  <p><a href="https://github.com/Mart2718/204chapter2FAQ" target="_blank" rel="noopener noreferrer">FAQ source and revision history on GitHub</a>.</p>
+</footer>
 
 <script>
 // ===== DATA =====
@@ -466,10 +487,10 @@ function renderFAQs() {
     item.className = 'accordion-item';
     item.innerHTML = `
       <button class="accordion-trigger" aria-expanded="false" aria-controls="panel-${faq.id}" id="trigger-${faq.id}">
-        <span>${faq.question}</span>
+        <span>${faq.question}<span class="faq-targets">${(faq.masteryTargets || []).join(' · ')}</span></span>
         ${chevronSVG}
       </button>
-      <div class="accordion-panel" id="panel-${faq.id}" role="region" aria-labelledby="trigger-${faq.id}">
+      <div class="accordion-panel" id="panel-${faq.id}" role="region" aria-labelledby="trigger-${faq.id}" hidden>
         <div class="accordion-panel-inner">${faq.answer}</div>
       </div>
     `;
@@ -483,6 +504,7 @@ function renderFAQs() {
       const expanded = trigger.getAttribute('aria-expanded') === 'true';
       trigger.setAttribute('aria-expanded', !expanded);
       if (!expanded) {
+        panel.hidden = false;
         panel.style.maxHeight = inner.scrollHeight + 'px';
         if (typeof renderMathInElement === 'function') {
           renderMathInElement(inner, {
@@ -495,6 +517,7 @@ function renderFAQs() {
         setTimeout(() => { panel.style.maxHeight = inner.scrollHeight + 'px'; }, 50);
       } else {
         panel.style.maxHeight = '0';
+        panel.hidden = true;
       }
     });
   });
@@ -542,8 +565,8 @@ function renderVideos() {
   // videos array in the data JSON. Order in categoryOrder controls display order
   // (put the most foundational category first).
   const categoryLabels = {
-    'sets-logic': { title: 'Set Theory & Venn Diagrams', desc: 'Set vocabulary, union, intersection, complement, set difference, and survey problem-solving with Venn diagrams (SLO 2.1 & 2.2)' },
-    'numeration': { title: 'Numeration Systems & Base Conversion', desc: 'Egyptian, Roman, Mayan, and Hindu-Arabic systems compared; base-10 place value; converting between bases 5, 2, and 10 (SLO 2.3 & 2.4)' }
+    'sets-logic': { title: 'Set Theory & Venn Diagrams', desc: 'Set vocabulary, operations, and survey problem solving (M2.01; connections to M2.02)' },
+    'numeration': { title: 'Numeration Systems & Base Conversion', desc: 'Historical systems, base-ten place value, and conversions in both directions (M2.03–M2.05)' }
   };
   const categoryOrder = ['sets-logic', 'numeration'];
 
