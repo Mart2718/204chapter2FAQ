@@ -376,6 +376,7 @@
 
   table { font-size: 0.9rem; }
   th { text-align: center; }
+[hidden]{display:none!important}#query,#target-filter{display:block;width:100%;max-width:100%;box-sizing:border-box;padding:.65rem;margin:.35rem 0 .85rem;font:inherit;color:#163642;background:white;border:1px solid #53717a;border-radius:6px}.target-filter{margin-bottom:1rem}.target-filter label{font-weight:600}.faq-targets{display:block;color:#135c5d;font-size:.83rem;margin-top:.35rem;font-weight:600}.copy-btn.copied{background:#166534}
 </style>
 </head>
 <body>
@@ -404,6 +405,7 @@
   <div class="tab-panel active" id="panel-faq" role="tabpanel" aria-labelledby="tab-faq">
     <p class="section-intro">Chapter 2 questions organized by purpose. Select a question to reveal its answer, and use its mastery target to return to the corresponding textbook lesson and practice.</p>
 
+    <div class="target-filter"><label for="query">Search questions and answers</label><input type="search" id="query" placeholder="Try place value or 2.3"><label for="target-filter">Review by mastery target</label><select id="target-filter"><option value="">All questions</option><option value="M2.01">M2.01 · Sets and Venn diagrams</option><option value="M2.02">M2.02 · Counting and number uses</option><option value="M2.03">M2.03 · Historical numeration</option><option value="M2.04">M2.04 · Base-ten place value</option><option value="M2.05">M2.05 · Bases two and five</option></select><p id="filter-status" role="status"></p></div>
     <section class="faq-category" aria-label="Conceptual clarity questions">
       <div class="category-header">
         <div class="category-icon conceptual" aria-hidden="true">💡</div>
@@ -487,7 +489,7 @@ function renderFAQs() {
     item.className = 'accordion-item';
     item.innerHTML = `
       <button class="accordion-trigger" aria-expanded="false" aria-controls="panel-${faq.id}" id="trigger-${faq.id}">
-        <span>${faq.question}<span class="faq-targets">${(faq.masteryTargets || []).join(' · ')}</span></span>
+        <span>${faq.question}<span class="faq-targets">${[faq.section,...faq.masteryTargets].join(' · ')}</span></span>
         ${chevronSVG}
       </button>
       <div class="accordion-panel" id="panel-${faq.id}" role="region" aria-labelledby="trigger-${faq.id}" hidden>
@@ -672,8 +674,13 @@ function renderPrompts() {
         ta.style.opacity = '0';
         document.body.appendChild(ta);
         ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
+        let copied=false;
+        try { copied=document.execCommand('copy'); } catch {} finally { ta.remove(); btn.focus(); }
+        if(!copied){
+          btn.textContent='Select and copy the prompt above';
+          setTimeout(()=>{btn.textContent='Copy Prompt';},3500);
+          return;
+        }
         btn.classList.add('copied');
         btn.innerHTML = `✓ Copied!`;
         setTimeout(() => { btn.classList.remove('copied'); btn.innerHTML = `Copy Prompt`; }, 2000);
@@ -733,6 +740,21 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   renderFAQs();
+  const search=document.getElementById('query'),filter=document.getElementById('target-filter');
+  function applyFilter(){
+    let count=0;
+    const query=search.value.trim().toLowerCase();
+    for(const faq of DATA.faqs){
+      const item=document.getElementById('trigger-'+faq.id).closest('.accordion-item');
+      item.hidden=!!(filter.value && !faq.masteryTargets.includes(filter.value)) || !item.textContent.toLowerCase().includes(query);
+      if(!item.hidden)count++;
+    }
+    document.querySelectorAll('#panel-faq .faq-category').forEach(group=>group.hidden=!group.querySelector('.accordion-item:not([hidden])'));
+    document.getElementById('filter-status').textContent=count?'Showing '+count+' of '+DATA.faqs.length+' questions.':'No matches. Clear the search or choose All questions.';
+  }
+  search.addEventListener('input',applyFilter);
+  filter.addEventListener('change',applyFilter);
+  applyFilter();
   renderApps();
   renderVideos();
   renderPrompts();

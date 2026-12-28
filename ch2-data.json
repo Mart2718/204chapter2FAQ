@@ -11,7 +11,8 @@
       "masteryTargets": [
         "M2.01",
         "M2.02"
-      ]
+      ],
+      "section": "Sections 2.1–2.2"
     },
     {
       "id": "faq-2",
@@ -20,7 +21,8 @@
       "answer": "<p>Set operations describe how the membership of collections changes when we combine, compare, or exclude elements. A Venn diagram shows the regions, but the regions must be interpreted relative to a stated universe.</p><div class=\"example-box\"><div class=\"label\">Four operations</div><p class=\"math-line\"><strong>Union:</strong> \\(A\\cup B\\) contains elements in \\(A\\) <em>or</em> \\(B\\), including those in both.</p><p class=\"math-line\"><strong>Intersection:</strong> \\(A\\cap B\\) contains elements in both sets.</p><p class=\"math-line\"><strong>Complement:</strong> \\(A^c=U\\setminus A\\) contains elements in the universe \\(U\\) but not in \\(A\\).</p><p class=\"math-line\"><strong>Difference:</strong> \\(A\\setminus B\\) contains elements in \\(A\\) but not in \\(B\\).</p></div><div class=\"example-box\"><div class=\"label\">Check each region</div><p class=\"math-line\">Let \\(U=\\{1,2,3,4,5,6,7,8,9\\}\\), \\(A=\\{1,2,3,4,5\\}\\), and \\(B=\\{2,4,6,8\\}\\).</p><p class=\"math-line\">\\(A\\cup B=\\{1,2,3,4,5,6,8\\}\\)</p><p class=\"math-line\">\\(A\\cap B=\\{2,4\\}\\)</p><p class=\"math-line\">\\(A^c=\\{6,7,8,9\\}\\)</p><p class=\"math-line\">\\(A\\setminus B=\\{1,3,5\\}\\)</p></div><div class=\"tip\"><div class=\"label\">Common confusion</div><p class=\"math-line\">\\(A\\setminus B\\) and \\(B\\setminus A\\) usually differ. Union and intersection are commutative: \\(A\\cup B=B\\cup A\\) and \\(A\\cap B=B\\cap A\\). In a Venn diagram, name the region in words before shading it.</p></div>",
       "masteryTargets": [
         "M2.01"
-      ]
+      ],
+      "section": "Section 2.1"
     },
     {
       "id": "faq-3",
@@ -29,7 +31,8 @@
       "answer": "<p>In the set operations used in this chapter, <strong>and</strong> means that both conditions hold; <strong>or</strong> means that at least one condition holds.</p><div class=\"example-box\"><div class=\"label\">Inclusive “or”</div><p class=\"math-line\">If \\(A\\) is the set of students who play soccer and \\(B\\) is the set who play basketball, then \\(A\\cap B\\) contains students who play <em>both</em>; \\(A\\cup B\\) contains those who play either or both.</p><p class=\"math-line\">In conversation, “juice or water” can suggest choosing just one. In mathematics, the union includes the overlap. If the intent is “one but not both,” that condition must be stated explicitly.</p></div><div class=\"tip\"><div class=\"label\">Try this</div><p class=\"math-line\">Suppose Maya plays both sports. Is Maya in the union, the intersection, or both? <strong>Both</strong>—the intersection is contained within the union.</p></div>",
       "masteryTargets": [
         "M2.01"
-      ]
+      ],
+      "section": "Section 2.1"
     },
     {
       "id": "faq-4",
@@ -38,7 +41,8 @@
       "answer": "<p>A <strong>number</strong> is an abstract quantity or position; a <strong>numeral</strong> is a written or spoken representation of a number. The meaning of a numerical label depends on its use.</p><div class=\"example-box\"><div class=\"label\">Three uses</div><p class=\"math-line\"><strong>Cardinal:</strong> “There are 4 blocks” tells how many blocks are in a collection.</p><p class=\"math-line\"><strong>Ordinal:</strong> “The fourth runner” tells a position in an ordering.</p><p class=\"math-line\"><strong>Identification:</strong> “Room 204” labels a place; the digits do not tell us how many rooms it contains.</p></div><div class=\"tip\"><div class=\"label\">What to notice with children</div><p class=\"math-line\">A child who recites counting words may still need practice matching one word to each object and understanding that the last count word gives the total. Counting sequence, one-to-one correspondence, and cardinality are related ideas, but children do not all acquire them in a single fixed sequence.</p></div>",
       "masteryTargets": [
         "M2.02"
-      ]
+      ],
+      "section": "Section 2.2"
     },
     {
       "id": "faq-5",
@@ -47,7 +51,8 @@
       "answer": "<p>Comparing systems helps us distinguish <em>what quantity is represented</em> from the symbols and conventions used to write it. Different systems are effective for different purposes; the goal is to notice their mathematical structures, not to rank cultures.</p><div class=\"example-box\"><div class=\"label\">Comparing the taught conventions</div><table class=\"faq-compare-table\"><caption>Structural features of four numeration systems</caption><thead><tr><th scope=\"col\">System</th><th scope=\"col\">How it builds numerals</th><th scope=\"col\">Position</th><th scope=\"col\">Zero</th></tr></thead><tbody><tr><td>Egyptian</td><td>Additive, based on powers of ten</td><td>No positional place value</td><td>No zero digit in the taught notation</td></tr><tr><td>Roman</td><td>Typically additive with standardized subtractive pairs</td><td>Order affects interpretation; not a positional base</td><td>No zero digit in the taught notation</td></tr><tr><td>Maya (Long Count)</td><td>Dot–bar numeral values and modified vigesimal grouping</td><td>Position weights 1, 20, 360, 7,200, …</td><td>Zero glyph used</td></tr><tr><td>Hindu-Arabic</td><td>Digits represent multiples of powers of ten</td><td>Positional base ten</td><td>Zero as number and placeholder</td></tr></tbody></table></div><div class=\"tip\"><div class=\"label\">Try a concrete comparison</div><p class=\"math-line\">In the Egyptian system taught here, a quantity is represented by adding symbols for 100s, 10s, and 1s. In Roman numerals, \\(XLIX\\) represents 49 under the usual subtractive rules. In Hindu-Arabic numerals, \\(304\\) uses zero to hold the tens place.</p><p class=\"math-line\">The Maya Long Count is not identical to ordinary base twenty: its third position is worth 360, not 400.</p></div>",
       "masteryTargets": [
         "M2.03"
-      ]
+      ],
+      "section": "Section 2.2"
     },
     {
       "id": "faq-6",
@@ -56,7 +61,8 @@
       "answer": "<p>The Hindu-Arabic numeration system developed through mathematical work in South Asia and was transmitted and further developed across scholarly traditions. Rather than assign a single unsupported invention date, focus on its distinguishing mathematical structure.</p><div class=\"example-box\"><div class=\"label\">Base-ten structure</div><p class=\"math-line\">We use ten digits: 0 through 9. Each position to the left represents a group ten times as large as the position to its right.</p><p class=\"math-line\">For example, \\(5,984=5(10^3)+9(10^2)+8(10^1)+4(10^0)\\).</p><p class=\"math-line\">The zero digit is both a way of representing no groups in a particular position and a numeral for the number zero. For instance, 3,042 and 342 represent different quantities.</p></div><div class=\"tip\"><div class=\"label\">Place value means more than labels</div><p class=\"math-line\">In 5,984, the digit 9 represents 900. The same number contains 598 complete tens (with 4 ones remaining) or 59 complete hundreds (with 84 remaining). Distinguish the value of an individual digit from the number of complete groups contained in the whole quantity.</p></div>",
       "masteryTargets": [
         "M2.04"
-      ]
+      ],
+      "section": "Section 2.3"
     },
     {
       "id": "faq-7",
@@ -65,7 +71,8 @@
       "answer": "<p>Maya mathematicians used dots (one), bars (five), and a zero glyph. In this course we read the <strong>modified vigesimal Maya Long Count</strong> convention, with positions arranged vertically from bottom to top.</p><div class=\"example-box\"><div class=\"label\">Use the exact convention</div><p class=\"math-line\">Long Count place weights from bottom to top are 1, 20, 360, 7,200, 144,000, … . The third position is 18 groups of 20 (=360), not \\(20^2=400\\). An ordinary base-twenty system would instead use 1, 20, 400, … .</p><p class=\"math-line\">A three-position numeral with 14 at the bottom, 0 in the middle, and 11 at the top represents \\(14(1)+0(20)+11(360)=3,974\\).</p></div><div class=\"tip\"><div class=\"label\">History without mixing calendars</div><p class=\"math-line\">The Long Count uses a 360-day <em>tun</em>. That unit is not the same as the 365-day <em>Haab</em> solar calendar or the 260-day <em>Tzolk’in</em> cycle. Maya communities and mathematical traditions are part of living history, not merely a vanished civilization.</p></div><p>For historical context, see the <a href=\"https://maya.nmai.si.edu/calendar/calendar-system\" target=\"_blank\" rel=\"noopener noreferrer\">Smithsonian’s Maya calendar overview</a>.</p>",
       "masteryTargets": [
         "M2.03"
-      ]
+      ],
+      "section": "Section 2.2"
     },
     {
       "id": "faq-8",
@@ -75,7 +82,8 @@
       "masteryTargets": [
         "M2.04",
         "M2.05"
-      ]
+      ],
+      "section": "Section 2.3"
     },
     {
       "id": "faq-9",
@@ -84,7 +92,8 @@
       "answer": "<p>For <strong>finite sets</strong>, a one-to-one correspondence pairs every element of one set with exactly one element of another, with none left over. The sets then have the same cardinality. Matching can compare quantities without relying on number names.</p><div class=\"example-box\"><div class=\"label\">From collections to numbers</div><p class=\"math-line\">Let \\(A=\\{a,b,c\\}\\) and \\(B=\\{1,2,3\\}\\). Pair \\(a\\leftrightarrow1\\), \\(b\\leftrightarrow2\\), \\(c\\leftrightarrow3\\). Both sets have three elements.</p><p class=\"math-line\">If one collection has an unmatched object after matching with a second finite collection, it has more elements. You can also count both collections and compare their cardinal numbers.</p></div><div class=\"caution\"><div class=\"label\">Important mathematical boundary</div><p class=\"math-line\">For infinite sets, a proper subset can have the same cardinality as the original set; for example, the natural numbers can be paired one-to-one with the positive even numbers. The finite-set comparison rule should not be stated without its finite assumption.</p></div>",
       "masteryTargets": [
         "M2.02"
-      ]
+      ],
+      "section": "Sections 2.1–2.2"
     },
     {
       "id": "faq-10",
@@ -94,7 +103,8 @@
       "masteryTargets": [
         "M2.01",
         "M2.02"
-      ]
+      ],
+      "section": "Sections 2.1–2.2"
     },
     {
       "id": "faq-11",
@@ -103,7 +113,8 @@
       "answer": "<p>In an overlapping-set survey, labels such as “both A and B” normally include people who also belong to C. The diagram must separate those inclusive totals into disjoint regions so no participant is counted twice.</p><div class=\"example-box\"><div class=\"label\">A worked three-set survey</div><p class=\"math-line\">In a group of 40, 20 participate in A, 18 in B, and 16 in C. There are 8 in A and B, 7 in A and C, 6 in B and C, and 3 in all three. Each given pairwise total includes those in all three.</p><p class=\"math-line\"><strong>All three:</strong> 3. <strong>Exactly A∩B:</strong> 8−3=5. <strong>Exactly A∩C:</strong> 7−3=4. <strong>Exactly B∩C:</strong> 6−3=3.</p><p class=\"math-line\"><strong>Only A:</strong> 20−5−4−3=8. <strong>Only B:</strong> 18−5−3−3=7. <strong>Only C:</strong> 16−4−3−3=6.</p><p class=\"math-line\"><strong>At least one:</strong> 3+5+4+3+8+7+6=36. <strong>None:</strong> 40−36=4.</p></div><div class=\"tip\"><div class=\"label\">A useful check</div><p class=\"math-line\">Sum all eight nonoverlapping regions to recover the survey total. If the triple overlap is not directly supplied, you may need equations instead of a simple fill-in-from-the-center procedure.</p></div>",
       "masteryTargets": [
         "M2.01"
-      ]
+      ],
+      "section": "Section 2.1.3"
     },
     {
       "id": "faq-12",
@@ -112,7 +123,8 @@
       "answer": "<p>The most common errors are using a digit that is not allowed in the base, reversing the order of remainders, and losing positions that have a zero digit.</p><div class=\"example-box\"><div class=\"label\">Base ten into base five</div><p class=\"math-line\">\\(17\\div5=3\\) remainder 2; \\(3\\div5=0\\) remainder 3. Read the remainders from the last quotient step back to the first: \\(17_{10}=32_5\\).</p><p class=\"math-line\">Check by expanded notation: \\(3(5)+2(1)=17\\).</p></div><div class=\"example-box\"><div class=\"label\">Base ten into base two</div><p class=\"math-line\">\\(21_{10}=10101_2\\) because \\(1(16)+0(8)+1(4)+0(2)+1(1)=21\\). The zero positions matter.</p><p class=\"math-line\">To convert back, multiply each digit by its base-place weight and add. Valid base-five digits are 0–4; valid base-two digits are 0–1.</p></div><div class=\"tip\"><div class=\"label\">Strategy</div><p class=\"math-line\">Before accepting any answer, check the allowed digits, the powers of the base, and the result of the reverse conversion. Explain the grouping rather than relying only on a calculator.</p></div>",
       "masteryTargets": [
         "M2.05"
-      ]
+      ],
+      "section": "Section 2.3"
     },
     {
       "id": "faq-13",
@@ -121,7 +133,8 @@
       "answer": "<p>The modern classroom convention for Roman numerals uses seven basic symbols: I=1, V=5, X=10, L=50, C=100, D=500, and M=1,000. It is largely additive, with specific subtraction conventions—not an arbitrary “smaller before larger” rule.</p><div class=\"example-box\"><div class=\"label\">Standard subtractive pairs</div><p class=\"math-line\">\\(IV=4\\), \\(IX=9\\), \\(XL=40\\), \\(XC=90\\), \\(CD=400\\), and \\(CM=900\\). For example, \\(XLIX=40+9=49\\).</p><p class=\"math-line\">Do not treat arbitrary pairs such as IL as standard 49; write XLIX under the taught convention.</p></div><div class=\"caution\"><div class=\"label\">Distinguish from base-ten place value</div><p class=\"math-line\">Roman order can change whether symbols are added or subtracted, but Roman numerals do not assign fixed powers-of-ten place weights to their positions. In 49, the 4 represents four tens; in XLIX, X and L are symbols with fixed values used in a subtractive pair.</p></div>",
       "masteryTargets": [
         "M2.03"
-      ]
+      ],
+      "section": "Section 2.2"
     },
     {
       "id": "faq-14",
@@ -130,7 +143,8 @@
       "answer": "<p>Counting and collection comparison develop through related ideas that can overlap rather than a universal sequence of rigid stages.</p><div class=\"example-box\"><div class=\"label\">Four things to notice</div><p class=\"math-line\"><strong>Number-word sequence:</strong> Can the child say counting words in a consistent order?</p><p class=\"math-line\"><strong>One-to-one correspondence:</strong> Does each object receive one count word?</p><p class=\"math-line\"><strong>Cardinality:</strong> Does the child understand that the last count word gives the total number in the collection?</p><p class=\"math-line\"><strong>Comparison:</strong> Can the child justify which collection contains more through matching, counting, or another representation?</p></div><div class=\"tip\"><div class=\"label\">Teaching response</div><p class=\"math-line\">Invite a child to count six blocks, then ask “How many altogether?” and “How do you know?” Rather than diagnosing the child from one clip or performance, listen for what their actions and explanations show and design a follow-up question.</p></div>",
       "masteryTargets": [
         "M2.02"
-      ]
+      ],
+      "section": "Sections 2.1–2.2"
     },
     {
       "id": "faq-15",
@@ -140,7 +154,8 @@
       "masteryTargets": [
         "M2.04",
         "M2.05"
-      ]
+      ],
+      "section": "Sections 2.2–2.3"
     },
     {
       "id": "faq-16",
@@ -151,7 +166,8 @@
         "M2.01",
         "M2.03",
         "M2.05"
-      ]
+      ],
+      "section": "Sections 2.1–2.3"
     },
     {
       "id": "faq-17",
@@ -160,7 +176,8 @@
       "answer": "<p>Zero is not a dispensable digit. In positional notation it marks a position with no groups, so the other digits keep their intended place values.</p><div class=\"example-box\"><div class=\"label\">A child says the zero does not matter</div><p class=\"math-line\">A child writes 3,042 and says, “Zero means nothing, so I can leave it out.” Ask the child to model 3 thousands, 0 hundreds, 4 tens, and 2 ones with a place-value chart or blocks.</p><p class=\"math-line\">Removing the zero gives 342, not 3,042. The 3 now represents 300 instead of 3,000. Compare both quantities and ask the child to explain the change.</p></div><div class=\"tip\"><div class=\"label\">Teacher move</div><p class=\"math-line\">Do not just correct the numeral. Ask, “Where are the hundreds?” or “What would your model look like if you removed the empty hundreds column?” This links the symbol to the grouping structure.</p></div>",
       "masteryTargets": [
         "M2.04"
-      ]
+      ],
+      "section": "Section 2.3"
     },
     {
       "id": "faq-18",
@@ -169,7 +186,8 @@
       "answer": "<p>Begin by writing each numeral in expanded notation. Then calculate the represented quantity in base ten. This avoids asking learners to “convert” a numeral that is already written in base ten.</p><div class=\"example-box\"><div class=\"label\">Same digits, different quantities</div><p class=\"math-line\">\\(101_2=1(2^2)+0(2^1)+1(2^0)=5\\).</p><p class=\"math-line\">\\(101_5=1(5^2)+0(5^1)+1(5^0)=26\\).</p><p class=\"math-line\">\\(101_{10}=1(10^2)+0(10^1)+1(10^0)=101\\).</p></div><div class=\"tip\"><div class=\"label\">What makes the difference?</div><p class=\"math-line\">The digit sequence is identical, but each place is a power of a different base. The base determines the quantity, so a numeral without its context can be ambiguous. This parallels Exercise 14 in Section 2.3.1.</p></div>",
       "masteryTargets": [
         "M2.05"
-      ]
+      ],
+      "section": "Section 2.3"
     },
     {
       "id": "faq-19",
@@ -178,7 +196,8 @@
       "answer": "<p>For finite collections, comparing whole numbers should involve reasoning about quantities, not only reciting which numeral comes later in the counting sequence.</p><div class=\"example-box\"><div class=\"label\">Two ways to compare 28 and 32</div><p class=\"math-line\"><strong>Method 1—place value:</strong> 32 has three tens and two ones, while 28 has two tens and eight ones. Because three tens are more than two tens, 32 is greater.</p><p class=\"math-line\"><strong>Method 2—matching or number line:</strong> Match 28 objects in each collection and notice four objects remain in the 32 collection; equivalently, 32 is four steps to the right of 28 on a number line.</p><p class=\"math-line\">Both methods justify \\(28<32\\), but one highlights place-value groups and the other highlights comparison of quantities or positions.</p></div><div class=\"tip\"><div class=\"label\">Future-teacher prompt</div><p class=\"math-line\">Ask a child to use a different representation to justify the same comparison. What does the second method make visible that the first does not?</p></div>",
       "masteryTargets": [
         "M2.02"
-      ]
+      ],
+      "section": "Section 2.2"
     }
   ],
   "videos": [
